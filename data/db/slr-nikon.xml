@@ -706,7 +706,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S DX Nikkor 16-80mm f/2.8-4E ED VR</model>
-        <model lang="en">NIKKOR AF-S 16-80mm f/2.8-4E DX ED VR</model>
+        <model lang="en">Nikkor AF-S 16-80mm f/2.8-4E DX ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.534</cropfactor>
         <calibration>
@@ -867,7 +867,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S DX Zoom-Nikkor 16-85mm f/3.5-5.6G ED VR</model>
-        <model lang="en">NIKKOR AF-S 16-85mm f/3.5-5.6G DX ED VR</model>
+        <model lang="en">Nikkor AF-S 16-85mm f/3.5-5.6G DX ED VR</model>
         <mount>Nikon F AF</mount>
         <!-- Average crop factor of Nikon APS-C cameras -->
         <cropfactor>1.528</cropfactor>
@@ -1193,7 +1193,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S DX VR Nikkor 18-55mm f/3.5-5.6G II</model>
-        <model lang="en">NIKKOR AF-S 18-55mm f/3.5-5.6G DX VR II</model>
+        <model lang="en">Nikkor AF-S 18-55mm f/3.5-5.6G DX VR II</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.523</cropfactor>
         <calibration>
@@ -1749,7 +1749,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 24-120mm f/4G ED VR 170</model>
-        <model lang="en">NIKKOR AF-S 24-120mm f/4G ED VR</model>
+        <model lang="en">Nikkor AF-S 24-120mm f/4G ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -1857,6 +1857,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF Zoom-Nikkor 28-85mm f/3.5-4.5</model>
+		<model lang="en">Nikkor AF 28-85mm f/3.5-4.5</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.0</cropfactor>
         <calibration>
@@ -2206,6 +2207,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF Zoom-Nikkor 70-210mm f/4</model>
+		<model lang="en">Nikkor AF 70-210mm f/4</model>
         <mount>Nikon F</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -2566,6 +2568,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 80-400mm f/4.5-5.6G ED VR</model>
+		<model lang="en">Nikkor AF-S 80-400mm f/4.5-5.6G ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.0</cropfactor>
         <calibration>
@@ -3044,6 +3047,25 @@
         </calibration>
     </lens>
 
+	<lens>
+        <maker>Nikon</maker>
+        <model>Nikon AF VR Zoom-Nikkor 80-400mm f/4.5-5.6D ED</model>
+		<model lang="en">Nikkor AF 80-400mm f/4.5-5.6D ED VR</model>
+        <mount>Nikon F AF</mount>
+        <cropfactor>1</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon D750 -->
+            <distortion model="ptlens" focal="80" a="-0.0226566" b="0.0696286" c="-0.0919989"/>
+            <distortion model="ptlens" focal="86" a="0.0009637" b="-0.0112172" c="-0.0014313"/>
+            <distortion model="ptlens" focal="135" a="0.0013912" b="-0.0029386" c="0.0027885"/>
+            <distortion model="ptlens" focal="165" a="3.81e-05" b="0.0016182" c="0.0032207"/>
+            <distortion model="ptlens" focal="230" a="0.0002803" b="0.0059832" c="-0.0014096"/>
+            <distortion model="ptlens" focal="280" a="-0.003005" b="0.0157045" c="-0.0059499"/>
+            <distortion model="ptlens" focal="360" a="-0.0031857" b="0.0220546" c="-0.0170847"/>
+            <distortion model="ptlens" focal="400" a="-0.0027536" b="0.0192746" c="-0.0124123"/>
+        </calibration>
+    </lens>
+
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF Nikkor 14mm f/2.8D ED</model>
@@ -3071,7 +3093,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 20mm f/1.8G ED</model>
-        <model lang="en">NIKKOR AF-S 20mm f/1.8G ED</model>
+        <model lang="en">Nikkor AF-S 20mm f/1.8G ED</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -3136,6 +3158,21 @@
             <distortion model="ptlens" focal="24" a="0.0202" b="-0.05926" c="0.03781"/>
             <!-- Taken with Nikon D600 -->
             <tca model="poly3" focal="24" br="-0.0002082" vr="1.0007055" bb="0.0001896" vb="0.9996373"/>
+			<!-- Taken with Nikon Z6II -->
+            <vignetting model="pa" focal="24" aperture="2.8" distance="10" k1="-1.5922" k2="1.4411" k3="-0.6052"/>
+            <vignetting model="pa" focal="24" aperture="2.8" distance="1000" k1="-1.5922" k2="1.4411" k3="-0.6052"/>
+            <vignetting model="pa" focal="24" aperture="4" distance="10" k1="-0.3970" k2="-0.3817" k3="0.1835"/>
+            <vignetting model="pa" focal="24" aperture="4" distance="1000" k1="-0.3970" k2="-0.3817" k3="0.1835"/>
+            <vignetting model="pa" focal="24" aperture="5.6" distance="10" k1="-0.5615" k2="0.2448" k3="-0.1407"/>
+            <vignetting model="pa" focal="24" aperture="5.6" distance="1000" k1="-0.5615" k2="0.2448" k3="-0.1407"/>
+            <vignetting model="pa" focal="24" aperture="8" distance="10" k1="-0.5184" k2="0.0786" k3="0.0123"/>
+            <vignetting model="pa" focal="24" aperture="8" distance="1000" k1="-0.5184" k2="0.0786" k3="0.0123"/>
+            <vignetting model="pa" focal="24" aperture="11" distance="10" k1="-0.5144" k2="0.0685" k3="0.0204"/>
+            <vignetting model="pa" focal="24" aperture="11" distance="1000" k1="-0.5144" k2="0.0685" k3="0.0204"/>
+            <vignetting model="pa" focal="24" aperture="16" distance="10" k1="-0.5179" k2="0.0771" k3="0.0156"/>
+            <vignetting model="pa" focal="24" aperture="16" distance="1000" k1="-0.5179" k2="0.0771" k3="0.0156"/>
+            <vignetting model="pa" focal="24" aperture="22" distance="10" k1="-0.5141" k2="0.0695" k3="0.0206"/>
+            <vignetting model="pa" focal="24" aperture="22" distance="1000" k1="-0.5141" k2="0.0695" k3="0.0206"/>
         </calibration>
     </lens>
 
@@ -3262,7 +3299,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 28mm f/1.8G</model>
-        <model lang="en">NIKKOR AF-S 28mm f/1.8G</model>
+        <model lang="en">Nikkor AF-S 28mm f/1.8G</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -3294,6 +3331,22 @@
             <!-- Taken with Nikon D600 -->
             <distortion model="ptlens" focal="35" a="0.01447" b="-0.03949" c="0.0153"/>
             <tca model="poly3" focal="35" br="-0.0001699" vr="1.0005262" bb="0.0001817" vb="0.9996614"/>
+			<vignetting model="pa" focal="35" aperture="2" distance="10" k1="-1.5158" k2="1.3376" k3="-0.5637"/>
+            <vignetting model="pa" focal="35" aperture="2" distance="1000" k1="-1.5158" k2="1.3376" k3="-0.5637"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="10" k1="0.0311" k2="-1.1078" k3="0.5339"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="1000" k1="0.0311" k2="-1.1078" k3="0.5339"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="10" k1="-0.2898" k2="0.3331" k3="-0.3592"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="1000" k1="-0.2898" k2="0.3331" k3="-0.3592"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="10" k1="-0.2627" k2="0.1415" k3="-0.0871"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="1000" k1="-0.2627" k2="0.1415" k3="-0.0871"/>
+            <vignetting model="pa" focal="35" aperture="8" distance="10" k1="-0.2380" k2="0.0474" k3="-0.0008"/>
+            <vignetting model="pa" focal="35" aperture="8" distance="1000" k1="-0.2380" k2="0.0474" k3="-0.0008"/>
+            <vignetting model="pa" focal="35" aperture="11" distance="10" k1="-0.2294" k2="0.0317" k3="0.0075"/>
+            <vignetting model="pa" focal="35" aperture="11" distance="1000" k1="-0.2294" k2="0.0317" k3="0.0075"/>
+            <vignetting model="pa" focal="35" aperture="16" distance="10" k1="-0.2394" k2="0.0446" k3="-0.0011"/>
+            <vignetting model="pa" focal="35" aperture="16" distance="1000" k1="-0.2394" k2="0.0446" k3="-0.0011"/>
+            <vignetting model="pa" focal="35" aperture="22" distance="10" k1="-0.2426" k2="0.0424" k3="0.0016"/>
+            <vignetting model="pa" focal="35" aperture="22" distance="1000" k1="-0.2426" k2="0.0424" k3="0.0016"/>
         </calibration>
     </lens>
 
@@ -3312,7 +3365,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S DX Nikkor 35mm f/1.8G</model>
-        <model lang="en">NIKKOR AF-S 35mm f/1.8G DX</model>
+        <model lang="en">Nikkor AF-S 35mm f/1.8G DX</model>
         <mount>Nikon F AF</mount>
         <!-- Average crop factor of Nikon APS-C cameras -->
         <cropfactor>1.528</cropfactor>
@@ -3371,6 +3424,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon Zoom-NIKKOR Auto 43-86mm F3.5</model>
+		<model lang="en">Nikkor Auto 43-86mm f/3.5</model>
         <mount>Nikon F</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -3619,6 +3673,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 58mm f/1.4G</model>
+		<model lang="en">Nikkor AF-S 58mm f/1.4G</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.0</cropfactor>
         <calibration>
@@ -3698,6 +3753,35 @@
         </calibration>
     </lens>
 
+	<lens>
+        <maker>Nikon</maker>
+        <model>Nikon AI-S Nikkor 180mm f/2.8 ED</model>
+        <model lang="en">Nikkor AI-S 180mm f/2.8 ED</model>
+        <mount>Nikon F AI-S</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon Z6II -->
+            <distortion model="ptlens" focal="180" a="-0.0074563" b="0.0306948" c="-0.0341106"/>
+            <tca model="poly3" focal="180" vr="0.9997966" vb="0.9999656"/>
+            <vignetting model="pa" focal="180" aperture="2.8" distance="10" k1="-1.3545" k2="1.4277" k3="-0.6498"/>
+            <vignetting model="pa" focal="180" aperture="2.8" distance="1000" k1="-1.3545" k2="1.4277" k3="-0.6498"/>
+            <vignetting model="pa" focal="180" aperture="4" distance="10" k1="-0.0111" k2="-0.5226" k3="0.2612"/>
+            <vignetting model="pa" focal="180" aperture="4" distance="1000" k1="-0.0111" k2="-0.5226" k3="0.2612"/>
+            <vignetting model="pa" focal="180" aperture="5.6" distance="10" k1="-0.1509" k2="0.0536" k3="-0.0541"/>
+            <vignetting model="pa" focal="180" aperture="5.6" distance="1000" k1="-0.1509" k2="0.0536" k3="-0.0541"/>
+            <vignetting model="pa" focal="180" aperture="8" distance="10" k1="-0.1335" k2="-0.0273" k3="0.0281"/>
+            <vignetting model="pa" focal="180" aperture="8" distance="1000" k1="-0.1335" k2="-0.0273" k3="0.0281"/>
+            <vignetting model="pa" focal="180" aperture="11" distance="10" k1="-0.1338" k2="-0.0286" k3="0.0280"/>
+            <vignetting model="pa" focal="180" aperture="11" distance="1000" k1="-0.1338" k2="-0.0286" k3="0.0280"/>
+            <vignetting model="pa" focal="180" aperture="16" distance="10" k1="-0.1329" k2="-0.0297" k3="0.0285"/>
+            <vignetting model="pa" focal="180" aperture="16" distance="1000" k1="-0.1329" k2="-0.0297" k3="0.0285"/>
+            <vignetting model="pa" focal="180" aperture="22" distance="10" k1="-0.1341" k2="-0.0278" k3="0.0270"/>
+            <vignetting model="pa" focal="180" aperture="22" distance="1000" k1="-0.1341" k2="-0.0278" k3="0.0270"/>
+            <vignetting model="pa" focal="180" aperture="32" distance="10" k1="-0.1446" k2="-0.0098" k3="0.0167"/>
+            <vignetting model="pa" focal="180" aperture="32" distance="1000" k1="-0.1446" k2="-0.0098" k3="0.0167"/>
+        </calibration>
+    </lens>
+
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AI-S Nikkor 500mm f/8 Reflex</model>
@@ -3726,7 +3810,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 85mm f/1.8G 179</model>
-        <model lang="en">NIKKOR AF-S 85mm f/1.8G</model>
+        <model lang="en">Nikkor AF-S 85mm f/1.8G</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -4043,7 +4127,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S VR Zoom-Nikkor 70-200mm f/4G IF-ED</model>
-        <model lang="en">NIKKOR AF-S 70-200mm f/4G IF-ED VR</model>
+        <model lang="en">Nikkor AF-S 70-200mm f/4G IF-ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -4083,7 +4167,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 50mm f/1.8G 176</model>
-        <model lang="en">NIKKOR AF-S 50mm f/1.8G</model>
+        <model lang="en">Nikkor AF-S 50mm f/1.8G</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.523</cropfactor>
         <calibration>
@@ -4107,7 +4191,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 50mm f/1.8G</model>
-        <model lang="en">NIKKOR AF-S 50mm f/1.8G</model>
+        <model lang="en">Nikkor AF-S 50mm f/1.8G</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -4341,7 +4425,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 50mm f/1.4G 160</model>
-        <model lang="en">NIKKOR AF-S 50mm f/1.4G</model>
+        <model lang="en">Nikkor AF-S 50mm f/1.4G</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.534</cropfactor>
         <calibration>
@@ -4353,7 +4437,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 50mm f/1.4G</model>
-        <model lang="en">NIKKOR AF-S 50mm f/1.4G</model>
+        <model lang="en">Nikkor AF-S 50mm f/1.4G</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -4496,7 +4580,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 600mm f/4G ED VR</model>
-        <model lang="en">NIKKOR AF-S 600mm f/4G ED VR</model>
+        <model lang="en">Nikkor AF-S 600mm f/4G ED VR</model>
         <mount>Nikon F AF</mount>
         <aperture min="4" max="22"/>
         <cropfactor>1</cropfactor>
@@ -4813,7 +4897,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 85mm f/1.4G</model>
-        <model lang="en">NIKKOR AF-S 85mm f/1.4G</model>
+        <model lang="en">Nikkor AF-S 85mm f/1.4G</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -4930,7 +5014,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 300mm f/4E PF ED VR</model>
-        <model lang="en">NIKKOR AF-S 300mm f/4E PF ED VR</model>
+        <model lang="en">Nikkor AF-S 300mm f/4E PF ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -4953,7 +5037,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S DX Nikkor 18-300mm f/3.5-5.6G ED VR</model>
-        <model lang="en">NIKKOR AF-S 18-300mm f/3.5-5.6G DX ED VR</model>
+        <model lang="en">Nikkor AF-S 18-300mm f/3.5-5.6G DX ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.534</cropfactor>
         <calibration>
@@ -4976,7 +5060,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 35mm f/1.8G ED</model>
-        <model lang="en">NIKKOR AF-S 35mm f/1.8G ED</model>
+        <model lang="en">Nikkor AF-S 35mm f/1.8G ED</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -5015,7 +5099,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-P DX Nikkor 18-55mm f/3.5-5.6G VR</model>
-        <model lang="en">NIKKOR AF-P 18-55mm f/3.5-5.6G DX VR</model>
+        <model lang="en">Nikkor AF-P 18-55mm f/3.5-5.6G DX VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.523</cropfactor>
         <calibration>
@@ -5105,7 +5189,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 70-200mm f/2.8G ED VR II 162</model>
-        <model lang="en">NIKKOR AF-S 70-200mm f/2.8G ED VR II</model>
+        <model lang="en">Nikkor AF-S 70-200mm f/2.8G ED VR II</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -5208,7 +5292,7 @@
         <model>Nikon AF-S Nikkor 70-200mm f/2.8G ED VR II + 2x extender</model>
         <model lang="en">Nikkor AF-S 70-200mm f/2.8G ED VR II + Kenko TELE+ HD 2.0X</model>
         <mount>Nikon F AF</mount>
-        <focal min="140" max="400"/> 
+        <focal min="140" max="400"/>
         <cropfactor>1.0</cropfactor>
         <calibration>
             <distortion model="ptlens" focal="140" a="0.0075453" b="-0.0282654" c="0.0411674"/>
@@ -5285,10 +5369,11 @@
             <vignetting model="pa" focal="70" aperture="32" distance="1000" k1="-0.5484" k2="0.7069" k3="-0.5361"/>
         </calibration>
     </lens>
-    
+
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF Zoom-Nikkor 28-105mm f/3.5-4.5D IF</model>
+		<model lang="en">Nikkor AF 28-105mm f/3.5-4.5D IF</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -5329,7 +5414,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-P DX Nikkor 70-300mm f/4.5-6.3G ED VR</model>
-        <model lang="en">NIKKOR AF-P 70-300mm f/4.5-6.3G DX ED VR</model>
+        <model lang="en">Nikkor AF-P 70-300mm f/4.5-6.3G DX ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.534</cropfactor>
         <calibration>
@@ -5346,7 +5431,7 @@
             <tca model="poly3" focal="135" vr="0.9999275" vb="0.9999038"/>
             <tca model="poly3" focal="200" vr="0.9998593" vb="0.9997647"/>
             <tca model="poly3" focal="300" vr="0.9997757" vb="0.9997447"/>
-            <!-- Taken with Nikon D5500 --> 
+            <!-- Taken with Nikon D5500 -->
             <vignetting model="pa" focal="70" aperture="4.5" distance="10" k1="-0.3477" k2="-0.2658" k3="0.1837"/>
             <vignetting model="pa" focal="70" aperture="4.5" distance="1000" k1="-0.3477" k2="-0.2658" k3="0.1837"/>
             <vignetting model="pa" focal="70" aperture="5.6" distance="10" k1="0.0536" k2="-0.6052" k3="0.2352"/>
@@ -5403,7 +5488,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-P Nikkor 70-300mm f/4.5-5.6E ED VR</model>
-        <model lang="en">NIKKOR AF-P 70-300mm f/4.5-5.6E ED VR</model>
+        <model lang="en">Nikkor AF-P 70-300mm f/4.5-5.6E ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -5748,6 +5833,23 @@
             <!-- Taken with Nikon Df -->
             <distortion model="ptlens" focal="85" a="-0.00562" b="0.02015" c="-0.01504"/>
             <tca model="poly3" focal="85" vr="1.0000037" vb="0.9998670"/>
+			<!-- Taken with Nikon Z6II -->
+            <vignetting model="pa" focal="85" aperture="2" distance="10" k1="-1.3280" k2="1.2856" k3="-0.5854"/>
+            <vignetting model="pa" focal="85" aperture="2" distance="1000" k1="-1.3280" k2="1.2856" k3="-0.5854"/>
+            <vignetting model="pa" focal="85" aperture="2.8" distance="10" k1="-0.0728" k2="-0.3411" k3="0.0436"/>
+            <vignetting model="pa" focal="85" aperture="2.8" distance="1000" k1="-0.0728" k2="-0.3411" k3="0.0436"/>
+            <vignetting model="pa" focal="85" aperture="4" distance="10" k1="-0.1761" k2="-0.0402" k3="0.0449"/>
+            <vignetting model="pa" focal="85" aperture="4" distance="1000" k1="-0.1761" k2="-0.0402" k3="0.0449"/>
+            <vignetting model="pa" focal="85" aperture="5.6" distance="10" k1="-0.1847" k2="-0.0250" k3="0.0356"/>
+            <vignetting model="pa" focal="85" aperture="5.6" distance="1000" k1="-0.1847" k2="-0.0250" k3="0.0356"/>
+            <vignetting model="pa" focal="85" aperture="8" distance="10" k1="-0.1923" k2="-0.0045" k3="0.0182"/>
+            <vignetting model="pa" focal="85" aperture="8" distance="1000" k1="-0.1923" k2="-0.0045" k3="0.0182"/>
+            <vignetting model="pa" focal="85" aperture="11" distance="10" k1="-0.2078" k2="0.0208" k3="0.0053"/>
+            <vignetting model="pa" focal="85" aperture="11" distance="1000" k1="-0.2078" k2="0.0208" k3="0.0053"/>
+            <vignetting model="pa" focal="85" aperture="16" distance="10" k1="-0.2113" k2="0.0144" k3="0.0159"/>
+            <vignetting model="pa" focal="85" aperture="16" distance="1000" k1="-0.2113" k2="0.0144" k3="0.0159"/>
+            <vignetting model="pa" focal="85" aperture="22" distance="10" k1="-0.2316" k2="0.0549" k3="-0.0092"/>
+            <vignetting model="pa" focal="85" aperture="22" distance="1000" k1="-0.2316" k2="0.0549" k3="-0.0092"/>
         </calibration>
     </lens>
 
@@ -5780,6 +5882,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S VR Nikkor 400mm f/2.8G ED</model>
+		<model lang="en">Nikkor AF-S 400mm f/2.8G ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.0</cropfactor>
         <calibration>
@@ -5874,7 +5977,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 70-200mm f/2.8E FL ED VR 164</model>
-        <model lang="en">NIKKOR AF-S 70-200mm f/2.8E FL ED VR</model>
+        <model lang="en">Nikkor AF-S 70-200mm f/2.8E FL ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -5897,7 +6000,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 300mm f/4D IF-ED</model>
-        <model lang="en">NIKKOR AF-S 300mm f/4D IF-ED</model>
+        <model lang="en">Nikkor AF-S 300mm f/4D IF-ED</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -5920,7 +6023,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF Nikkor 300mm f/4 IF-ED</model>
-        <model lang="en">NIKKOR AF 300mm f/4 IF-ED</model>
+        <model lang="en">Nikkor AF 300mm f/4 IF-ED</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -5947,7 +6050,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 24-70mm f/2.8E ED VR 170</model>
-        <model lang="en">NIKKOR AF-S 24-70mm f/2.8E ED VR</model>
+        <model lang="en">Nikkor AF-S 24-70mm f/2.8E ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -5991,7 +6094,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>200-500mm F5.6 174</model>
-        <model lang="en">NIKKOR AF-S 200-500mm f/5.6E ED VR</model>
+        <model lang="en">Nikkor AF-S 200-500mm f/5.6E ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.534</cropfactor>
         <calibration>
@@ -6006,11 +6109,11 @@
             <tca model="poly3" focal="500" vr="0.9998470" vb="0.9998154"/>
         </calibration>
     </lens>
-    
+
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 200-500mm f/5.6E ED VR</model>
-        <model lang="en">NIKKOR AF-S 200-500mm f/5.6E ED VR</model>
+        <model lang="en">Nikkor AF-S 200-500mm f/5.6E ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -6238,11 +6341,11 @@
             <tca model="poly3" focal="35" vr="1.0001831" vb="1.0000038"/>
         </calibration>
     </lens>
-    
+
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 24mm f/1.8G ED</model>
-        <model lang="en">NIKKOR AF-S 24mm f/1.8G ED</model>
+        <model lang="en">Nikkor AF-S 24mm f/1.8G ED</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.001</cropfactor>
         <calibration>
@@ -6268,6 +6371,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S VR Zoom-Nikkor 70-200mm f/2.8G IF-ED</model>
+		<model lang="en">Nikkor AF-S 70-200mm f/2.8G IF-ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.0</cropfactor>
         <calibration>
@@ -6339,6 +6443,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 500mm f/5.6E PF ED VR</model>
+		<model lang="en">Nikkor AF-S 500mm f/5.6E PF ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.0</cropfactor>
         <calibration>
@@ -6359,6 +6464,7 @@
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S Nikkor 600mm f/4E FL ED VR</model>
+		<model lang="en">Nikkor AF-S 600mm f/4E FL ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1.0</cropfactor>
         <calibration>
@@ -6399,10 +6505,11 @@
             <vignetting model="pa" focal="850" aperture="32" distance="1000" k1="0.0217" k2="-0.0964" k3="0.0697"/>
         </calibration>
     </lens>
-    
+
     <lens>
         <maker>Nikon</maker>
         <model>Nikon AF-S VR Zoom-Nikkor 200-400mm f/4G IF-ED</model>
+		<model lang="en">Nikkor AF-S 200-400mm f/4G IF-ED VR</model>
         <mount>Nikon F AF</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -6530,4 +6637,132 @@
             <vignetting model="pa" focal="60" aperture="32" distance="1000" k1="-0.2890" k2="0.0225" k3="0.0074"/>
         </calibration>
      </lens>
+
+    <lens>
+        <maker>Nikon</maker>
+        <model>Nikon AF-S VR Nikkor 500mm f/4G ED</model>
+		<model lang="en">Nikkor AF-S 500mm f/4G ED VR</model>
+        <mount>Nikon F AF</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon D7200 -->
+            <vignetting model="pa" focal="500" aperture="4" distance="10" k1="-0.5750" k2="0.4061" k3="-0.1684"/>
+            <vignetting model="pa" focal="500" aperture="4" distance="1000" k1="-0.5750" k2="0.4061" k3="-0.1684"/>
+            <vignetting model="pa" focal="500" aperture="5.6" distance="10" k1="-0.0624" k2="-0.3637" k3="0.2318"/>
+            <vignetting model="pa" focal="500" aperture="5.6" distance="1000" k1="-0.0624" k2="-0.3637" k3="0.2318"/>
+            <vignetting model="pa" focal="500" aperture="8" distance="10" k1="-0.0411" k2="0.0402" k3="-0.0333"/>
+            <vignetting model="pa" focal="500" aperture="8" distance="1000" k1="-0.0411" k2="0.0402" k3="-0.0333"/>
+            <vignetting model="pa" focal="500" aperture="22" distance="10" k1="-0.0995" k2="0.2070" k3="-0.1323"/>
+            <vignetting model="pa" focal="500" aperture="22" distance="1000" k1="-0.0995" k2="0.2070" k3="-0.1323"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Nikon</maker>
+        <model>Nikon AF Zoom-Nikkor 28-200mm f/3.5-5.6D IF</model>
+		<model lang="en">Nikkor AF 28-200mm f/3.5-5.6D IF</model>
+        <mount>Nikon F AF</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon D750 -->
+            <distortion model="ptlens" focal="28" a="0.0422278" b="-0.1248604" c="0.0569341"/>
+            <distortion model="ptlens" focal="35" a="0.0237085" b="-0.0614173" c="0.0264684"/>
+            <distortion model="ptlens" focal="50" a="0.0077786" b="-0.0060326" c="4.7e-06"/>
+            <distortion model="ptlens" focal="70" a="0.0043246" b="0.0039335" c="-0.0014798"/>
+            <distortion model="ptlens" focal="86" a="0.0041078" b="0.0062392" c="-0.0047369"/>
+            <distortion model="ptlens" focal="105" a="0.0047285" b="0.0002316" c="0.0069412"/>
+            <distortion model="ptlens" focal="135" a="-0.008452" b="0.0415919" c="-0.0312315"/>
+            <distortion model="ptlens" focal="200" a="0.0079589" b="-0.0082101" c="0.0106575"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Nikon</maker>
+        <model>Nikon AF Zoom-Nikkor 35-70mm f/3.3-4.5 N</model>
+		<model lang="en">Nikkor AF 35-70mm f/3.3-4.5 N</model>
+        <mount>Nikon F AF</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon D800 -->
+            <distortion model="ptlens" focal="35" a="-0.00237" b="0.000106" c="-0.022245"/>
+            <distortion model="ptlens" focal="45" a="0.0012105" b="-0.0051791" c="-0.004876"/>
+            <distortion model="ptlens" focal="52" a="-0.0022594" b="0.0089562" c="-0.0143964"/>
+            <distortion model="ptlens" focal="60" a="-0.0024173" b="0.0110509" c="-0.0136647"/>
+            <distortion model="ptlens" focal="70" a="-0.0036065" b="0.016091" c="-0.0178092"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Nikon</maker>
+        <model>Nikon AF-S DX Nikkor 55-200mm f/4-5.6G ED VR II</model>
+        <model lang="en">Nikkor AF-S 55-200mm f/4-5.6G DX ED VR II</model>
+        <mount>Nikon F AF</mount>
+        <cropfactor>1.523</cropfactor>
+        <calibration>
+			<!-- Taken with Nikon D90 -->
+            <distortion model="ptlens" focal="55.0" a="0.006958" b="-0.03165" c="0.025076" /><!-- 13 lines across 4 photos -->
+            <distortion model="ptlens" focal="72.0" a="-0.00419" b="0.017144" c="-0.023715" /><!-- 9 lines across 2 photos -->
+            <distortion model="ptlens" focal="102.0" a="0.001448" b="0.000889" c="0.001214" /><!-- 6 lines across 2 photos -->
+            <distortion model="ptlens" focal="130.0" a="-0.002887" b="0.016505" c="-0.015651" /><!-- 14 lines across 4 photos -->
+            <distortion model="ptlens" focal="170.0" a="-0.007665" b="0.03225" c="-0.033995" /><!-- 6 lines across 1 photo -->
+            <distortion model="ptlens" focal="200.0" a="-0.001473" b="0.013414" c="-0.016094" /><!-- 10 lines across 7 photos -->
+            <tca model="poly3" focal="55.0"  vr="1.00017" vb="1.00011" />
+            <tca model="poly3" focal="70.0"  vr="1.00002" vb="1.00008" />
+            <tca model="poly3" focal="85.0"  vr="0.99989" vb="1.00005" />
+            <tca model="poly3" focal="105.0" vr="0.99975" vb="1.00001" />
+            <tca model="poly3" focal="130.0" vr="0.99961" vb="0.99997" />
+            <tca model="poly3" focal="200.0" vr="0.99947" vb="0.99995" />
+			<vignetting model="pa" focal="55" aperture="4" distance="10" k1="-0.1123" k2="-0.5893" k3="0.3088"/>
+            <vignetting model="pa" focal="55" aperture="4" distance="1000" k1="-0.1123" k2="-0.5893" k3="0.3088"/>
+            <vignetting model="pa" focal="55" aperture="5.6" distance="10" k1="-0.0336" k2="-0.1324" k3="-0.0688"/>
+            <vignetting model="pa" focal="55" aperture="5.6" distance="1000" k1="-0.0336" k2="-0.1324" k3="-0.0688"/>
+            <vignetting model="pa" focal="55" aperture="8" distance="10" k1="-0.0777" k2="-0.0406" k3="0.0384"/>
+            <vignetting model="pa" focal="55" aperture="8" distance="1000" k1="-0.0777" k2="-0.0406" k3="0.0384"/>
+            <vignetting model="pa" focal="55" aperture="11" distance="10" k1="-0.0812" k2="-0.0243" k3="0.0248"/>
+            <vignetting model="pa" focal="55" aperture="11" distance="1000" k1="-0.0812" k2="-0.0243" k3="0.0248"/>
+            <vignetting model="pa" focal="55" aperture="16" distance="10" k1="-0.0898" k2="-0.0048" k3="0.0129"/>
+            <vignetting model="pa" focal="55" aperture="16" distance="1000" k1="-0.0898" k2="-0.0048" k3="0.0129"/>
+            <vignetting model="pa" focal="55" aperture="22" distance="10" k1="-0.0770" k2="-0.0331" k3="0.0303"/>
+            <vignetting model="pa" focal="55" aperture="22" distance="1000" k1="-0.0770" k2="-0.0331" k3="0.0303"/>
+            <vignetting model="pa" focal="72" aperture="4.2" distance="10" k1="-0.1988" k2="-0.2709" k3="-0.0019"/>
+            <vignetting model="pa" focal="72" aperture="4.2" distance="1000" k1="-0.1988" k2="-0.2709" k3="-0.0019"/>
+            <vignetting model="pa" focal="72" aperture="5.6" distance="10" k1="-0.0123" k2="-0.2215" k3="-0.1445"/>
+            <vignetting model="pa" focal="72" aperture="5.6" distance="1000" k1="-0.0123" k2="-0.2215" k3="-0.1445"/>
+            <vignetting model="pa" focal="72" aperture="8" distance="10" k1="-0.1681" k2="0.3387" k3="-0.3078"/>
+            <vignetting model="pa" focal="72" aperture="8" distance="1000" k1="-0.1681" k2="0.3387" k3="-0.3078"/>
+            <vignetting model="pa" focal="72" aperture="11" distance="10" k1="-0.0742" k2="-0.0288" k3="0.0310"/>
+            <vignetting model="pa" focal="72" aperture="11" distance="1000" k1="-0.0742" k2="-0.0288" k3="0.0310"/>
+            <vignetting model="pa" focal="72" aperture="16" distance="10" k1="-0.0677" k2="-0.0438" k3="0.0390"/>
+            <vignetting model="pa" focal="72" aperture="16" distance="1000" k1="-0.0677" k2="-0.0438" k3="0.0390"/>
+            <vignetting model="pa" focal="72" aperture="22" distance="10" k1="-0.0742" k2="-0.0225" k3="0.0256"/>
+            <vignetting model="pa" focal="72" aperture="22" distance="1000" k1="-0.0742" k2="-0.0225" k3="0.0256"/>
+            <vignetting model="pa" focal="72" aperture="25" distance="10" k1="-0.0765" k2="-0.0150" k3="0.0183"/>
+            <vignetting model="pa" focal="72" aperture="25" distance="1000" k1="-0.0765" k2="-0.0150" k3="0.0183"/>
+            <vignetting model="pa" focal="110" aperture="4.5" distance="10" k1="0.0161" k2="-0.9623" k3="0.4959"/>
+            <vignetting model="pa" focal="110" aperture="4.5" distance="1000" k1="0.0161" k2="-0.9623" k3="0.4959"/>
+            <vignetting model="pa" focal="110" aperture="6.3" distance="10" k1="0.0644" k2="-0.3357" k3="-0.0481"/>
+            <vignetting model="pa" focal="110" aperture="6.3" distance="1000" k1="0.0644" k2="-0.3357" k3="-0.0481"/>
+            <vignetting model="pa" focal="110" aperture="9" distance="10" k1="-0.1138" k2="0.1963" k3="-0.1805"/>
+            <vignetting model="pa" focal="110" aperture="9" distance="1000" k1="-0.1138" k2="0.1963" k3="-0.1805"/>
+            <vignetting model="pa" focal="110" aperture="13" distance="10" k1="-0.0536" k2="-0.0353" k3="0.0310"/>
+            <vignetting model="pa" focal="110" aperture="13" distance="1000" k1="-0.0536" k2="-0.0353" k3="0.0310"/>
+            <vignetting model="pa" focal="110" aperture="18" distance="10" k1="-0.0502" k2="-0.0428" k3="0.0339"/>
+            <vignetting model="pa" focal="110" aperture="18" distance="1000" k1="-0.0502" k2="-0.0428" k3="0.0339"/>
+            <vignetting model="pa" focal="110" aperture="25" distance="10" k1="-0.0555" k2="-0.0280" k3="0.0254"/>
+            <vignetting model="pa" focal="110" aperture="25" distance="1000" k1="-0.0555" k2="-0.0280" k3="0.0254"/>
+            <vignetting model="pa" focal="200" aperture="5.6" distance="10" k1="-0.2966" k2="-0.3398" k3="0.2865"/>
+            <vignetting model="pa" focal="200" aperture="5.6" distance="1000" k1="-0.2966" k2="-0.3398" k3="0.2865"/>
+            <vignetting model="pa" focal="200" aperture="8" distance="10" k1="-0.0256" k2="0.0250" k3="-0.1116"/>
+            <vignetting model="pa" focal="200" aperture="8" distance="1000" k1="-0.0256" k2="0.0250" k3="-0.1116"/>
+            <vignetting model="pa" focal="200" aperture="11" distance="10" k1="-0.0271" k2="-0.0274" k3="0.0215"/>
+            <vignetting model="pa" focal="200" aperture="11" distance="1000" k1="-0.0271" k2="-0.0274" k3="0.0215"/>
+            <vignetting model="pa" focal="200" aperture="16" distance="10" k1="-0.0259" k2="-0.0311" k3="0.0243"/>
+            <vignetting model="pa" focal="200" aperture="16" distance="1000" k1="-0.0259" k2="-0.0311" k3="0.0243"/>
+            <vignetting model="pa" focal="200" aperture="22" distance="10" k1="-0.0312" k2="-0.0181" k3="0.0149"/>
+            <vignetting model="pa" focal="200" aperture="22" distance="1000" k1="-0.0312" k2="-0.0181" k3="0.0149"/>
+            <vignetting model="pa" focal="200" aperture="32" distance="10" k1="-0.0255" k2="-0.0297" k3="0.0228"/>
+            <vignetting model="pa" focal="200" aperture="32" distance="1000" k1="-0.0255" k2="-0.0297" k3="0.0228"/>
+        </calibration>
+    </lens>
+
 </lensdatabase>

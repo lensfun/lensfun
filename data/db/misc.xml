@@ -238,12 +238,45 @@
 
     <lens>
         <maker>Cosina</maker>
-        <model>24mm 2.0 Macro</model>
+        <model>24mm 1:2.0 Macro</model>
         <mount>Pentax K</mount>
         <cropfactor>1.526</cropfactor>
         <calibration>
             <distortion model="ptlens" focal="24" a="0.00037" b="-0.00528" c="-0.00728"/>
             <tca model="poly3" focal="24" br="-0.0002357" vr="1.0013614" bb="0.0001470" vb="0.9995308"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Cosina</maker>
+        <model>Cosinon-W 28mm 1:2.8</model>
+        <mount>Pentax K</mount>
+        <cropfactor>1.53</cropfactor>
+        <calibration>
+	    <!-- Taken with Pentax K-m -->
+            <distortion model="ptlens" focal="28" a="-0.00072" b="0.00224" c="-0.01593"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Cosina</maker>
+        <model>Cosinon-W 35mm 1:2.8</model>
+        <mount>Pentax K</mount>
+        <cropfactor>1.53</cropfactor>
+        <calibration>
+	    <!-- Taken with Pentax K-m -->
+            <distortion model="ptlens" focal="35" a="-0.00476" b="0.02113" c="-0.02704"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Cosina</maker>
+        <model>Cosinon-T 135mm 1:3.5</model>
+        <mount>Pentax K</mount>
+        <cropfactor>1.53</cropfactor>
+        <calibration>
+	    <!-- Taken with Pentax K-m -->
+            <distortion model="ptlens" focal="135" a="-0.00342" b="0.00703" c="0.00751"/>
         </calibration>
     </lens>
 
@@ -300,7 +333,7 @@
 
     <lens>
         <maker>Voigtländer</maker>
-        <model>Skoparex 1:3,4/35</model>
+        <model>Skoparex 1:3.4/35</model>
         <mount>DKL</mount>
         <cropfactor>1.529</cropfactor>
         <calibration>
@@ -312,7 +345,7 @@
 
     <lens>
         <maker>Voigtländer</maker>
-        <model>Color-Skopar X 1:2,8/50</model>
+        <model>Color-Skopar X 1:2.8/50</model>
         <mount>DKL</mount>
         <cropfactor>1.529</cropfactor>
         <calibration>
@@ -804,6 +837,157 @@
     </lens>
 
     <lens>
+        <maker>Meke</maker>
+        <maker lang="en">Meike</maker>
+        <model>Meke FF 35mm f/2.0</model>
+        <model lang="en">Meike AF 35mm F2 FF</model>
+        <mount>Leica L</mount>
+        <mount>Sony E</mount>
+        <mount>Nikon Z</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Panasonic DC-S5M2 -->
+            <distortion model="ptlens" focal="35" a="0.00525" b="-0.0136368" c="-0.0017048"/>
+	    <tca model="poly3" focal="35" vr="1.0001950" vb="1.0000015"/>
+            <vignetting model="pa" focal="35" aperture="2" distance="10" k1="-1.0648" k2="0.3717" k3="-0.0018"/>
+            <vignetting model="pa" focal="35" aperture="2" distance="1000" k1="-1.0648" k2="0.3717" k3="-0.0018"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="10" k1="-0.4798" k2="-0.1365" k3="0.0793"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="1000" k1="-0.4798" k2="-0.1365" k3="0.0793"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="10" k1="-0.5688" k2="0.1505" k3="-0.0374"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="1000" k1="-0.5688" k2="0.1505" k3="-0.0374"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="10" k1="-0.5591" k2="0.0976" k3="0.0155"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="1000" k1="-0.5591" k2="0.0976" k3="0.0155"/>
+            <vignetting model="pa" focal="35" aperture="22" distance="10" k1="-0.5960" k2="0.1593" k3="-0.0180"/>
+            <vignetting model="pa" focal="35" aperture="22" distance="1000" k1="-0.5960" k2="0.1593" k3="-0.0180"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Meike</maker>
+        <!-- Note: the LensModel string is actually "SKY85mm f/1.8 DCM "$FIRMWARE_DATE so
+                    the latest EF name is "SKY85mm f/1.8 DCM Mar  7", but that is terrile to match
+                    so we list this as the actual lens name -->
+        <model>Meike 85mm f/1.8</model>
+        <mount>Nikon F AF</mount>
+        <mount>Canon EF</mount>
+        <mount>Fujifilm X</mount>
+        <mount>Nikon Z</mount>
+        <mount>Sony E</mount>
+        <cropfactor>1.005</cropfactor>
+        <calibration>
+            <!-- Taken with Canon EOS 6D -->
+            <tca model="poly3" focal="85" vr="1.00003" vb="0.99998" />
+            <vignetting model="pa" focal="85" aperture="1.8" distance="0.84" k1="-0.3107" k2="-0.4079" k3="0.2468"/>
+            <vignetting model="pa" focal="85" aperture="1.8" distance="81" k1="-1.0522" k2="0.7454" k3="-0.3115"/>
+            <vignetting model="pa" focal="85" aperture="2" distance="0.84" k1="-0.1687" k2="-0.0209" k3="-0.1517"/>
+            <vignetting model="pa" focal="85" aperture="2" distance="81" k1="-0.1365" k2="-0.7079" k3="0.3600"/>
+            <vignetting model="pa" focal="85" aperture="2.8" distance="0.84" k1="-0.2808" k2="0.3726" k3="-0.3106"/>
+            <vignetting model="pa" focal="85" aperture="2.8" distance="81" k1="-0.0531" k2="-0.0432" k3="-0.2276"/>
+            <vignetting model="pa" focal="85" aperture="4" distance="0.84" k1="-0.2182" k2="0.0570" k3="0.0143"/>
+            <vignetting model="pa" focal="85" aperture="4" distance="81" k1="-0.2781" k2="0.7198" k3="-0.6362"/>
+            <vignetting model="pa" focal="85" aperture="5.6" distance="0.84" k1="-0.2409" k2="0.0966" k3="-0.0052"/>
+            <vignetting model="pa" focal="85" aperture="5.6" distance="81" k1="-0.1903" k2="0.2795" k3="-0.1731"/>
+            <vignetting model="pa" focal="85" aperture="8" distance="0.84" k1="-0.2595" k2="0.1309" k3="-0.0240"/>
+            <vignetting model="pa" focal="85" aperture="8" distance="81" k1="-0.1708" k2="0.1512" k3="-0.0373"/>
+            <vignetting model="pa" focal="85" aperture="11" distance="0.84" k1="-0.2773" k2="0.1671" k3="-0.0459"/>
+            <vignetting model="pa" focal="85" aperture="11" distance="81" k1="-0.1865" k2="0.1781" k3="-0.0527"/>
+            <vignetting model="pa" focal="85" aperture="16" distance="0.84" k1="-0.2920" k2="0.1965" k3="-0.0649"/>
+            <vignetting model="pa" focal="85" aperture="16" distance="81" k1="-0.2017" k2="0.2017" k3="-0.0665"/>
+            <vignetting model="pa" focal="85" aperture="22" distance="0.84" k1="-0.3007" k2="0.2079" k3="-0.0700"/>
+            <vignetting model="pa" focal="85" aperture="22" distance="81" k1="-0.2133" k2="0.2207" k3="-0.0789"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Meke</maker>
+		<maker lang="en">Meike</maker>
+        <model>MEKE SL 85mm F1.8 STM PRO</model>
+        <model lang="en">Meike SL 85mm F1.8 STM PRO</model>
+        <mount>Leica L</mount>
+        <mount>Sony E</mount>
+        <mount>Nikon Z</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Panasonic DC-S5M2 -->
+            <distortion model="ptlens" focal="85" a="0.0008575" b="-0.001944" c="0.0059697"/>
+            <tca model="poly3" focal="85" vr="1.0001181" vb="0.9999511"/>
+            <vignetting model="pa" focal="85" aperture="1.8" distance="10" k1="-1.1746" k2="1.0453" k3="-0.4870"/>
+            <vignetting model="pa" focal="85" aperture="1.8" distance="1000" k1="-1.1746" k2="1.0453" k3="-0.4870"/>
+            <vignetting model="pa" focal="85" aperture="2" distance="10" k1="-0.4264" k2="-0.4206" k3="0.3090"/>
+            <vignetting model="pa" focal="85" aperture="2" distance="1000" k1="-0.4264" k2="-0.4206" k3="0.3090"/>
+            <vignetting model="pa" focal="85" aperture="2.5" distance="10" k1="-0.0534" k2="-0.2135" k3="-0.0821"/>
+            <vignetting model="pa" focal="85" aperture="2.5" distance="1000" k1="-0.0534" k2="-0.2135" k3="-0.0821"/>
+            <vignetting model="pa" focal="85" aperture="4" distance="10" k1="-0.2086" k2="0.2356" k3="-0.1852"/>
+            <vignetting model="pa" focal="85" aperture="4" distance="1000" k1="-0.2086" k2="0.2356" k3="-0.1852"/>
+            <vignetting model="pa" focal="85" aperture="5.6" distance="10" k1="-0.1370" k2="-0.0181" k3="0.0443"/>
+            <vignetting model="pa" focal="85" aperture="5.6" distance="1000" k1="-0.1370" k2="-0.0181" k3="0.0443"/>
+            <vignetting model="pa" focal="85" aperture="8" distance="10" k1="-0.1653" k2="0.0401" k3="0.0038"/>
+            <vignetting model="pa" focal="85" aperture="8" distance="1000" k1="-0.1653" k2="0.0401" k3="0.0038"/>
+            <vignetting model="pa" focal="85" aperture="11" distance="10" k1="-0.1799" k2="0.0840" k3="-0.0302"/>
+            <vignetting model="pa" focal="85" aperture="11" distance="1000" k1="-0.1799" k2="0.0840" k3="-0.0302"/>
+            <vignetting model="pa" focal="85" aperture="14" distance="10" k1="-0.1810" k2="0.0727" k3="-0.0176"/>
+            <vignetting model="pa" focal="85" aperture="14" distance="1000" k1="-0.1810" k2="0.0727" k3="-0.0176"/>
+            <vignetting model="pa" focal="85" aperture="16" distance="10" k1="-0.1805" k2="0.0690" k3="-0.0142"/>
+            <vignetting model="pa" focal="85" aperture="16" distance="1000" k1="-0.1805" k2="0.0690" k3="-0.0142"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Meike</maker>
+        <model>MEKE SL 35mm F1.8 STM PRO</model>
+        <model lang="en">Meike SL 35mm F1.8 STM PRO</model>
+        <mount>Leica L</mount>
+        <mount>Sony E</mount>
+        <mount>Nikon Z</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Panasonic DC-S5M2 -->
+            <distortion model="ptlens" focal="35" a="0.0113377" b="-0.0419105" c="0.0261978"/>
+			<tca model="poly3" focal="35" vr="1.0001955" vb="0.9999741"/>
+			<vignetting model="pa" focal="35" aperture="1.8" distance="10" k1="-1.1656" k2="0.6250" k3="-0.1447"/>
+            <vignetting model="pa" focal="35" aperture="1.8" distance="1000" k1="-1.1656" k2="0.6250" k3="-0.1447"/>
+            <vignetting model="pa" focal="35" aperture="2" distance="10" k1="-0.6787" k2="-0.2233" k3="0.2773"/>
+            <vignetting model="pa" focal="35" aperture="2" distance="1000" k1="-0.6787" k2="-0.2233" k3="0.2773"/>
+            <vignetting model="pa" focal="35" aperture="2.2" distance="10" k1="-0.5683" k2="-0.3094" k3="0.2762"/>
+            <vignetting model="pa" focal="35" aperture="2.2" distance="1000" k1="-0.5683" k2="-0.3094" k3="0.2762"/>
+            <vignetting model="pa" focal="35" aperture="2.5" distance="10" k1="-0.5980" k2="0.0073" k3="0.0179"/>
+            <vignetting model="pa" focal="35" aperture="2.5" distance="1000" k1="-0.5980" k2="0.0073" k3="0.0179"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="10" k1="-0.6725" k2="0.3022" k3="-0.1750"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="1000" k1="-0.6725" k2="0.3022" k3="-0.1750"/>
+            <vignetting model="pa" focal="35" aperture="3.2" distance="10" k1="-0.7100" k2="0.4025" k3="-0.2040"/>
+            <vignetting model="pa" focal="35" aperture="3.2" distance="1000" k1="-0.7100" k2="0.4025" k3="-0.2040"/>
+            <vignetting model="pa" focal="35" aperture="3.5" distance="10" k1="-0.6994" k2="0.3517" k3="-0.1480"/>
+            <vignetting model="pa" focal="35" aperture="3.5" distance="1000" k1="-0.6994" k2="0.3517" k3="-0.1480"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="10" k1="-0.6854" k2="0.2944" k3="-0.0955"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="1000" k1="-0.6854" k2="0.2944" k3="-0.0955"/>
+            <vignetting model="pa" focal="35" aperture="4.5" distance="10" k1="-0.6843" k2="0.2918" k3="-0.0941"/>
+            <vignetting model="pa" focal="35" aperture="4.5" distance="1000" k1="-0.6843" k2="0.2918" k3="-0.0941"/>
+            <vignetting model="pa" focal="35" aperture="5" distance="10" k1="-0.6831" k2="0.2895" k3="-0.0929"/>
+            <vignetting model="pa" focal="35" aperture="5" distance="1000" k1="-0.6831" k2="0.2895" k3="-0.0929"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="10" k1="-0.6818" k2="0.2858" k3="-0.0904"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="1000" k1="-0.6818" k2="0.2858" k3="-0.0904"/>
+            <vignetting model="pa" focal="35" aperture="6.3" distance="10" k1="-0.6807" k2="0.2834" k3="-0.0892"/>
+            <vignetting model="pa" focal="35" aperture="6.3" distance="1000" k1="-0.6807" k2="0.2834" k3="-0.0892"/>
+            <vignetting model="pa" focal="35" aperture="7.1" distance="10" k1="-0.6796" k2="0.2812" k3="-0.0881"/>
+            <vignetting model="pa" focal="35" aperture="7.1" distance="1000" k1="-0.6796" k2="0.2812" k3="-0.0881"/>
+            <vignetting model="pa" focal="35" aperture="8" distance="10" k1="-0.6790" k2="0.2805" k3="-0.0881"/>
+            <vignetting model="pa" focal="35" aperture="8" distance="1000" k1="-0.6790" k2="0.2805" k3="-0.0881"/>
+            <vignetting model="pa" focal="35" aperture="9" distance="10" k1="-0.6776" k2="0.2773" k3="-0.0861"/>
+            <vignetting model="pa" focal="35" aperture="9" distance="1000" k1="-0.6776" k2="0.2773" k3="-0.0861"/>
+            <vignetting model="pa" focal="35" aperture="10" distance="10" k1="-0.6770" k2="0.2758" k3="-0.0852"/>
+            <vignetting model="pa" focal="35" aperture="10" distance="1000" k1="-0.6770" k2="0.2758" k3="-0.0852"/>
+            <vignetting model="pa" focal="35" aperture="11" distance="10" k1="-0.6775" k2="0.2768" k3="-0.0860"/>
+            <vignetting model="pa" focal="35" aperture="11" distance="1000" k1="-0.6775" k2="0.2768" k3="-0.0860"/>
+            <vignetting model="pa" focal="35" aperture="13" distance="10" k1="-0.6791" k2="0.2809" k3="-0.0892"/>
+            <vignetting model="pa" focal="35" aperture="13" distance="1000" k1="-0.6791" k2="0.2809" k3="-0.0892"/>
+            <vignetting model="pa" focal="35" aperture="14" distance="10" k1="-0.6797" k2="0.2814" k3="-0.0891"/>
+            <vignetting model="pa" focal="35" aperture="14" distance="1000" k1="-0.6797" k2="0.2814" k3="-0.0891"/>
+            <vignetting model="pa" focal="35" aperture="16" distance="10" k1="-0.6811" k2="0.2822" k3="-0.0888"/>
+            <vignetting model="pa" focal="35" aperture="16" distance="1000" k1="-0.6811" k2="0.2822" k3="-0.0888"/>
+        </calibration>
+    </lens>
+
+    <lens>
         <maker>Zeiss</maker>
         <model>Standard</model>
         <mount>lumia1520</mount>
@@ -840,6 +1024,31 @@
             <!-- Taken with Fujifilm X-M1 -->
             <distortion model="ptlens" focal="28" a="0.00434" b="-0.0172" c="0.00123"/>
             <tca model="poly3" focal="28" br="-0.0000279" vr="1.0014112" bb="0.0000139" vb="0.9988365"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Venus</maker>
+        <model>Laowa 15mm f/2.0 Zero-D</model>
+        <mount>Canon RF</mount>
+        <mount>Leica L</mount>
+        <mount>Nikon Z</mount>
+        <mount>Sony E</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Sony ILCE-7M3 (α7 III) -->
+            <distortion model="ptlens" focal="15" a="0.011" b="-0.039" c="0.037" />
+            <tca model="poly3" focal="15.0" br="0.0000531" vr="1.0000188" bb="-0.0000209" vb="1.0002574" />
+            <vignetting model="pa" focal="15.0" aperture="2.0" distance="10" k1="-2.2078764" k2="2.2634768" k3="-0.8871928" />
+            <vignetting model="pa" focal="15.0" aperture="2.0" distance="1000" k1="-2.2078764" k2="2.2634768" k3="-0.8871928" />
+            <vignetting model="pa" focal="15.0" aperture="2.8" distance="10" k1="-1.5619761" k2="1.1635995" k3="-0.3595095" />
+            <vignetting model="pa" focal="15.0" aperture="2.8" distance="1000" k1="-1.5619761" k2="1.1635995" k3="-0.3595095" />
+            <vignetting model="pa" focal="15.0" aperture="4.0" distance="10" k1="-1.5690378" k2="1.4012558" k3="-0.5505992" />
+            <vignetting model="pa" focal="15.0" aperture="4.0" distance="1000" k1="-1.5690378" k2="1.4012558" k3="-0.5505992" />
+            <vignetting model="pa" focal="15.0" aperture="5.6" distance="10" k1="-1.5725713" k2="1.3957040" k3="-0.5204646" />
+            <vignetting model="pa" focal="15.0" aperture="5.6" distance="1000" k1="-1.5725713" k2="1.3957040" k3="-0.5204646" />
+            <vignetting model="pa" focal="15.0" aperture="22.0" distance="10" k1="-1.5953936" k2="1.4430328" k3="-0.5461794" />
+            <vignetting model="pa" focal="15.0" aperture="22.0" distance="1000" k1="-1.5953936" k2="1.4430328" k3="-0.5461794" />
         </calibration>
     </lens>
 
@@ -997,7 +1206,7 @@
         <cropfactor>1</cropfactor>
         <calibration>
             <!-- Taken with Nikon Z 6II -->
-            <!-- this lens has very bad vignetting in the corenrs around 2.8-4.0 apperture -->
+            <!-- this lens has very bad vignetting in the corners around 2.8-4.0 aperture -->
             <distortion model="ptlens" focal="50" a="0.00493" b="-0.02527" c="0.01242"/>
             <vignetting model="pa" focal="50" aperture="1.4" distance="10" k1="-1.1683" k2="0.8130" k3="-0.3889"/>
             <vignetting model="pa" focal="50" aperture="1.4" distance="1000" k1="-1.1683" k2="0.8130" k3="-0.3889"/>
@@ -1141,7 +1350,7 @@
     <lens>
         <maker>Voigtländer</maker>
         <model>Voigtlander Super Wide-Heliar 15mm f/4.5 III</model>
-        <model lang="en">15mm F4,5 Super Wide Heliar aspherical III</model>
+        <model lang="en">15mm F4.5 Super Wide Heliar Aspherical III</model>
         <mount>Sony E</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -1212,8 +1421,8 @@
 
     <lens>
         <maker>Voigtländer</maker>
-        <model>Voigtlander HELIAR-HYPER WIDE 10mm F5.6</model>
-        <model lang="en">HELIAR-HYPER WIDE 10mm F5.6</model>
+        <model>Voigtlander Heliar-Hyper Wide 10mm F5.6</model>
+        <model lang="en">Heliar-Hyper Wide 10mm F5.6</model>
         <mount>Sony E</mount>
         <cropfactor>1</cropfactor>
         <calibration>
@@ -1236,7 +1445,10 @@
     <lens>
         <maker>Viltrox</maker>
         <model>23mmF1.4XM</model>
+	<model lang="en">Viltrox AF 23mm F1.4 XF/Z/L</model>
         <mount>Fujifilm X</mount>
+	<mount>Nikon Z</mount>
+        <mount>Leica L</mount>
         <cropfactor>1.53</cropfactor>
         <calibration>
             <!-- Taken with Fujifilm X-T20 -->
@@ -1320,8 +1532,11 @@
 
     <lens>
         <maker>Viltrox</maker>
-        <model>AF 33mm f/1.4 XF</model>
+        <model>Viltrox AF 33mm f/1.4 XF</model>
         <mount>Fujifilm X</mount>
+	<mount>Sony E</mount>
+        <mount>Nikon Z</mount>
+	<mount>Canon EF</mount>
         <cropfactor>1.534</cropfactor>
         <calibration>
 	    <!-- Taken with Fujifilm X-S10 -->
@@ -1452,7 +1667,7 @@
 
     <lens>
         <maker>Voigtländer</maker>
-        <model>APO-LANTHAR 50mm F2 Aspherical</model>
+        <model>APO-Lanthar 50mm F2 Aspherical</model>
         <mount>Sony E</mount>
         <mount>Nikon Z</mount>
         <cropfactor>1.0</cropfactor>
@@ -1544,7 +1759,7 @@
 
     <lens>
         <maker>Venus</maker>
-        <model>LAOWA C&amp;D-Dreamer MFT 10mm F2.0</model>
+        <model>Laowa C&amp;D-Dreamer MFT 10mm F2.0</model>
         <mount>Micro 4/3 System</mount>
         <cropfactor>2</cropfactor>
         <calibration>
@@ -1565,14 +1780,14 @@
 
     <lens>
         <maker>7Artisans</maker>
-        <model>7Artisans APS-C 60mm f/2.8 II</model>
+        <model>7Artisans 60mm f/2.8 II APS-C</model>
         <mount>Nikon Z</mount>
         <mount>Fujifilm X</mount>
         <mount>Sony E</mount>
         <mount>Leica L</mount>
         <mount>Canon EF-M</mount>
-	<mount>Canon RF</mount>
-	<mount>Micro 4/3 System</mount>
+	    <mount>Canon RF</mount>
+	    <mount>Micro 4/3 System</mount>
         <cropfactor>1.5</cropfactor>
         <calibration>
 	     <!-- Taken with Nikon Z50 -->
@@ -1593,7 +1808,7 @@
 
     <lens>
         <maker>7Artisans</maker>
-        <model>7Artisans 35mm f/1.4 APS-C</model>
+        <model>7Artisans 35mm f/1.4 APS-C (manual)</model>
         <mount>Sony E</mount>
         <mount>Nikon Z</mount>
         <mount>Fujifilm X</mount>
@@ -1602,10 +1817,41 @@
         <mount>Canon RF</mount>
         <mount>Micro 4/3 System</mount>
         <cropfactor>1.534</cropfactor>
-        <!-- Taken with Sony ILCE-5100 -->
         <calibration>
+            <!-- Taken with Sony ILCE-5100 -->
             <distortion model="ptlens" focal="35" a="0.00335917" b="-0.0207364" c="0.0185543"/>
             <tca model="poly3" focal="35" vr="1.0000960" vb="0.9998935"/>
+            <!-- Taken with Sony NEX-5T -->
+            <vignetting model="pa" focal="35" aperture="1.4" distance="10" k1="-1.1844" k2="0.8820" k3="-0.3509"/>
+            <vignetting model="pa" focal="35" aperture="1.4" distance="1000" k1="-1.1844" k2="0.8820" k3="-0.3509"/>
+            <vignetting model="pa" focal="35" aperture="2" distance="10" k1="-0.3742" k2="-0.4995" k3="0.3566"/>
+            <vignetting model="pa" focal="35" aperture="2" distance="1000" k1="-0.3742" k2="-0.4995" k3="0.3566"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="10" k1="-0.2822" k2="-0.1245" k3="-0.0660"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="1000" k1="-0.2822" k2="-0.1245" k3="-0.0660"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="10" k1="-0.4625" k2="0.5770" k3="-0.5193"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="1000" k1="-0.4625" k2="0.5770" k3="-0.5193"/>
+            <vignetting model="pa" focal="35" aperture="8" distance="10" k1="-0.4629" k2="0.4935" k3="-0.3414"/>
+            <vignetting model="pa" focal="35" aperture="8" distance="1000" k1="-0.4629" k2="0.4935" k3="-0.3414"/>
+            <vignetting model="pa" focal="35" aperture="11" distance="10" k1="-0.3882" k2="0.2003" k3="-0.0784"/>
+            <vignetting model="pa" focal="35" aperture="11" distance="1000" k1="-0.3882" k2="0.2003" k3="-0.0784"/>
+            <vignetting model="pa" focal="35" aperture="16" distance="10" k1="-0.3958" k2="0.2014" k3="-0.0789"/>
+            <vignetting model="pa" focal="35" aperture="16" distance="1000" k1="-0.3958" k2="0.2014" k3="-0.0789"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>7Artisans</maker>
+        <model>7Artisans 18mm f/5.6 Full Frame</model>
+        <mount>Leica L</mount>
+        <mount>Nikon Z</mount>
+        <mount>Sony E</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Panasonic DC-S5M2 -->
+            <distortion model="ptlens" focal="18" a="0.0598779" b="-0.1336256" c="0.0579053"/>
+			<!-- Taken with Nikon Z6M2 -->
+            <vignetting model="pa" focal="18" aperture="5.6" distance="10" k1="-2.1036" k2="2.0044" k3="-0.7755"/>
+            <vignetting model="pa" focal="18" aperture="5.6" distance="1000" k1="-2.1036" k2="2.0044" k3="-0.7755"/>
         </calibration>
     </lens>
 
@@ -1631,8 +1877,10 @@
     <lens>
         <maker>Viltrox</maker>
         <model>Viltrox 16mm F1.8 FE</model>
-        <model lang="en">Viltrox AF 16mm F1.8 FE</model>
+        <model lang="en">Viltrox AF 16mm F1.8 FE/L/Z</model>
         <mount>Sony E</mount>
+		<mount>Leica L</mount>
+	    <mount>Nikon Z</mount>
         <cropfactor>1</cropfactor>
         <calibration>
             <!-- Taken with Sony ILCE-7M4 -->
@@ -1914,7 +2162,7 @@
 
     <lens>
         <maker>TTArtisan</maker>
-        <model>TTARTISAN 35mm f/1.8</model>
+        <model>TTArtisan 35mm f/1.8</model>
         <mount>Sony E</mount>
         <mount>Fujifilm X</mount>
         <mount>Nikon Z</mount>
@@ -2074,6 +2322,623 @@
             <vignetting model="pa" focal="85" aperture="16" distance="1000" k1="-0.5096" k2="1.1108" k3="-1.0059"/>
             <vignetting model="pa" focal="85" aperture="22" distance="10" k1="-0.5634" k2="1.2344" k3="-1.0220"/>
             <vignetting model="pa" focal="85" aperture="22" distance="1000" k1="-0.5634" k2="1.2344" k3="-1.0220"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Toshiba</maker>
+        <model>Tosner MC 28mm f/2.8</model>
+        <mount>M42</mount>
+        <cropfactor>2.0</cropfactor>
+        <aspect-ratio>4:3</aspect-ratio>
+        <calibration>
+            <!-- Taken with Olympus E-3 -->
+            <distortion model="ptlens" focal="28" a="0.0023994" b="-0.0092999" c="0.0032453"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Sun</maker>
+        <model>Sun Wide YS-28 28mm f/2.8</model>
+        <mount>Olympus OM</mount>
+        <mount>T2</mount>
+        <cropfactor>2.0</cropfactor>
+        <aspect-ratio>4:3</aspect-ratio>
+        <calibration>
+            <!-- Taken with Olympus E-3 -->
+            <distortion model="ptlens" focal="28" a="-0.0012759" b="0.0084523" c="-0.024386"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Yongnuo</maker>
+        <model>Yongnuo YN 33mm F/1.4S DA DSM WL Pro</model>
+        <mount>Sony E</mount>
+        <mount>Nikon Z</mount>
+        <mount>Fujifilm X</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <distortion model="ptlens" focal="33" a="0.007196" b="-0.0321865" c="0.018428"/>
+            <tca model="poly3" focal="33" vr="1.0001762" vb="0.9999956"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Voigtländer</maker>
+        <model>35mm f/2</model>
+        <model lang="en">APO-Lanthar 35mm F2 Aspherical II</model>
+        <mount>Nikon Z</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon Z6III -->
+            <distortion model="ptlens" focal="35" a="0.00726" b="-0.01914" c="0.0101"/>
+            <tca model="poly3" focal="35.0" vr="1.0000325" vb="0.9999729" />            
+            <vignetting model="pa" focal="35" aperture="2" distance="0.27" k1="-1.5077" k2="1.2986" k3="-0.4997"/>
+            <vignetting model="pa" focal="35" aperture="2" distance="0.54" k1="-1.8845" k2="1.8993" k3="-0.7999"/>
+            <vignetting model="pa" focal="35" aperture="2" distance="1.62" k1="-2.0537" k2="2.1760" k3="-0.9398"/>
+            <vignetting model="pa" focal="35" aperture="2" distance="1000" k1="-2.1139" k2="2.2638" k3="-0.9802"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="0.27" k1="-0.4028" k2="-0.3614" k3="0.2385"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="0.54" k1="-0.4711" k2="-0.5282" k3="0.3748"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="1.62" k1="-0.5103" k2="-0.6242" k3="0.4640"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="1000" k1="-0.5259" k2="-0.6767" k3="0.5127"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="0.27" k1="-0.4734" k2="-0.0289" k3="0.0814"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="0.54" k1="-0.6048" k2="0.0652" k3="0.0343"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="1.62" k1="-0.6758" k2="0.1247" k3="-0.0003"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="1000" k1="-0.7045" k2="0.1404" k3="-0.0072"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="0.27" k1="-0.4665" k2="-0.0491" k3="0.0965"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="0.54" k1="-0.5809" k2="-0.0174" k3="0.1053"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="1.62" k1="-0.6463" k2="0.0142" k3="0.0997"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="1000" k1="-0.6761" k2="0.0273" k3="0.0995"/>
+            <vignetting model="pa" focal="35" aperture="16" distance="0.27" k1="-0.4873" k2="-0.0271" k3="0.0859"/>
+            <vignetting model="pa" focal="35" aperture="16" distance="0.54" k1="-0.5879" k2="-0.0363" k3="0.1203"/>
+            <vignetting model="pa" focal="35" aperture="16" distance="1.62" k1="-0.6509" k2="-0.0147" k3="0.1216"/>
+            <vignetting model="pa" focal="35" aperture="16" distance="1000" k1="-0.6799" k2="-0.0177" k3="0.1383"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Viltrox</maker>
+        <model>Viltrox AF 24mm f/1.8 Z</model>
+        <mount>Nikon Z</mount>
+	<mount>Sony E</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon Z 7M2 -->
+            <distortion model="ptlens" focal="24" a="0.0249269" b="-0.0543687" c="0.008157"/>
+            <tca model="poly3" focal="24" vr="1.0000223" vb="1.0000681"/>
+            <vignetting model="pa" focal="24" aperture="2.5" distance="10" k1="-0.5772" k2="-0.5038" k3="0.3510"/>
+            <vignetting model="pa" focal="24" aperture="2.5" distance="1000" k1="-0.5772" k2="-0.5038" k3="0.3510"/>
+            <vignetting model="pa" focal="24" aperture="3.5" distance="10" k1="-0.7603" k2="0.3546" k3="-0.2574"/>
+            <vignetting model="pa" focal="24" aperture="3.5" distance="1000" k1="-0.7603" k2="0.3546" k3="-0.2574"/>
+            <vignetting model="pa" focal="24" aperture="5" distance="10" k1="-0.8577" k2="0.6503" k3="-0.4135"/>
+            <vignetting model="pa" focal="24" aperture="5" distance="1000" k1="-0.8577" k2="0.6503" k3="-0.4135"/>
+            <vignetting model="pa" focal="24" aperture="16" distance="10" k1="-1.1036" k2="0.8706" k3="-0.3483"/>
+            <vignetting model="pa" focal="24" aperture="16" distance="1000" k1="-1.1036" k2="0.8706" k3="-0.3483"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Viltrox</maker>
+        <model>Viltrox 25mm F1.7 E</model>
+        <mount>Sony E</mount>
+        <mount>Fujifilm X</mount>
+        <mount>Nikon Z</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Sony ILCE-6300 -->
+            <distortion model="ptlens" focal="25" a="0.0077109" b="-0.017343" c="-0.0047719"/>
+	    <tca model="poly3" focal="25" br="0.0000000" vr="1.0000915" bb="0.0000000" vb="1.0000006"/>
+            <vignetting model="pa" focal="25" aperture="1.7" distance="10" k1="-1.7226" k2="1.5240" k3="-0.5954"/>
+            <vignetting model="pa" focal="25" aperture="1.7" distance="1000" k1="-1.7226" k2="1.5240" k3="-0.5954"/>
+            <vignetting model="pa" focal="25" aperture="2.5" distance="10" k1="-0.2780" k2="-0.7057" k3="0.3732"/>
+            <vignetting model="pa" focal="25" aperture="2.5" distance="1000" k1="-0.2780" k2="-0.7057" k3="0.3732"/>
+            <vignetting model="pa" focal="25" aperture="3.5" distance="10" k1="-0.5135" k2="0.2398" k3="-0.2095"/>
+            <vignetting model="pa" focal="25" aperture="3.5" distance="1000" k1="-0.5135" k2="0.2398" k3="-0.2095"/>
+            <vignetting model="pa" focal="25" aperture="5" distance="10" k1="-0.4946" k2="0.1013" k3="-0.0237"/>
+            <vignetting model="pa" focal="25" aperture="5" distance="1000" k1="-0.4946" k2="0.1013" k3="-0.0237"/>
+            <vignetting model="pa" focal="25" aperture="5.6" distance="10" k1="-0.4892" k2="0.1022" k3="-0.0266"/>
+            <vignetting model="pa" focal="25" aperture="5.6" distance="1000" k1="-0.4892" k2="0.1022" k3="-0.0266"/>
+            <vignetting model="pa" focal="25" aperture="8" distance="10" k1="-0.5044" k2="0.1242" k3="-0.0378"/>
+            <vignetting model="pa" focal="25" aperture="8" distance="1000" k1="-0.5044" k2="0.1242" k3="-0.0378"/>
+            <vignetting model="pa" focal="25" aperture="11" distance="10" k1="-0.5137" k2="0.1323" k3="-0.0398"/>
+            <vignetting model="pa" focal="25" aperture="11" distance="1000" k1="-0.5137" k2="0.1323" k3="-0.0398"/>
+            <vignetting model="pa" focal="25" aperture="16" distance="10" k1="-0.5224" k2="0.1506" k3="-0.0504"/>
+            <vignetting model="pa" focal="25" aperture="16" distance="1000" k1="-0.5224" k2="0.1506" k3="-0.0504"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Quantaray</maker>
+        <model>Quantaray M-AF 35-80mm F4-5.6</model>
+        <mount>Sony Alpha</mount>
+        <mount>Canon EF</mount>
+        <mount>Nikon F</mount>
+        <mount>Pentak K</mount>
+        <mount>Minolta AF</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <distortion model="ptlens" focal="35" a="0.0015815" b="-0.0112007" c="-0.0200474"/>
+            <distortion model="ptlens" focal="40" a="0.0190515" b="-0.0717364" c="0.0771513"/>
+            <distortion model="ptlens" focal="50" a="-0.0008184" b="0.0086762" c="-0.0086718"/>
+            <distortion model="ptlens" focal="60" a="-0.0024195" b="0.0235516" c="-0.0250162"/>
+            <distortion model="ptlens" focal="80" a="-0.0053188" b="0.022185" c="-0.0051987"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Yongnuo</maker>
+        <model>YN11mm F/1.8S DA DSM WL</model>
+        <mount>Sony E</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Sony ILCE-6500 -->
+            <distortion model="ptlens" focal="11" a="0.0281566" b="-0.0669607" c="0.0008234"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>AstrHori</maker>
+        <model>AstrHori 10mm f/8</model>
+        <mount>Fujifilm X</mount>
+        <mount>Sony E</mount>
+        <mount>Nikon Z</mount>
+        <mount>Leica L</mount>
+        <mount>Micro 4/3 System</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Fujifilm X -->
+            <distortion model="ptlens" focal="10" a="0.0367" b="-0.14238" c="-0.03253"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>7Artisans</maker>
+        <model>7Artisans 18mm f/6.3 II</model>
+        <mount>Fujifilm X</mount>
+        <mount>Sony E</mount>
+        <mount>Nikon Z</mount>
+        <mount>Leica L</mount>
+        <mount>Micro 4/3 System</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Fujifilm X-E2S -->
+            <distortion model="ptlens" focal="18" a="0.01834" b="-0.05398" c="0.02237"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Sun</maker>
+        <model>Sun Wide Zoom Macro 24-40mm f/3.5</model>
+        <mount>M42</mount>
+        <mount>Pentax K</mount>
+        <mount>Canon EF</mount>
+        <mount>Nikon F</mount>
+        <mount>Contax/Yashica</mount>
+        <mount>Olympus OM</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Sony ILCE-6300 -->
+            <distortion model="ptlens" focal="24" a="0.0051895" b="-0.0216318" c="0.0037977"/>
+            <distortion model="ptlens" focal="28" a="0.0031533" b="-0.0149907" c="0.004447"/>
+            <distortion model="ptlens" focal="32" a="0.0016957" b="-0.0085964" c="0.0029656"/>
+            <distortion model="ptlens" focal="35" a="-0.0018592" b="0.0052734" c="-0.0119461"/>
+            <distortion model="ptlens" focal="40" a="-0.0026852" b="0.0060547" c="-0.0057911"/>
+            <tca model="poly3" focal="24" br="-0.0000338" vr="1.0002684" bb="0.0000262" vb="1.0000347"/>
+            <tca model="poly3" focal="28" br="-0.0000019" vr="1.0002051" bb="0.0000078" vb="1.0001071"/>
+            <tca model="poly3" focal="32" br="-0.0000201" vr="1.0001849" bb="0.0000390" vb="1.0001097"/>
+            <tca model="poly3" focal="35" br="-0.0000236" vr="1.0001473" bb="0.0000212" vb="1.0001531"/>
+            <tca model="poly3" focal="40" br="-0.0000072" vr="1.0000785" bb="-0.0000017" vb="1.0001938"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Yashica</maker>
+        <model>Yashica DSB 55mm f/2</model>
+        <mount>Contax/Yashica</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon Z6 -->
+            <distortion model="ptlens" focal="55" a="1.6e-05" b="-0.0102041" c="0.0105145"/>
+			<tca model="poly3" focal="55" vr="0.9999684" vb="1.0000623"/>
+			<vignetting model="pa" focal="55" aperture="2" distance="10" k1="-1.7181" k2="1.6947" k3="-0.7425"/>
+            <vignetting model="pa" focal="55" aperture="2" distance="1000" k1="-1.7181" k2="1.6947" k3="-0.7425"/>
+            <vignetting model="pa" focal="55" aperture="2.8" distance="10" k1="-0.1240" k2="-1.2761" k3="0.7821"/>
+            <vignetting model="pa" focal="55" aperture="2.8" distance="1000" k1="-0.1240" k2="-1.2761" k3="0.7821"/>
+            <vignetting model="pa" focal="55" aperture="4" distance="10" k1="-0.3217" k2="0.2768" k3="-0.3648"/>
+            <vignetting model="pa" focal="55" aperture="4" distance="1000" k1="-0.3217" k2="0.2768" k3="-0.3648"/>
+            <vignetting model="pa" focal="55" aperture="5.6" distance="10" k1="-0.3156" k2="0.1062" k3="-0.0357"/>
+            <vignetting model="pa" focal="55" aperture="5.6" distance="1000" k1="-0.3156" k2="0.1062" k3="-0.0357"/>
+            <vignetting model="pa" focal="55" aperture="8" distance="10" k1="-0.3376" k2="0.1448" k3="-0.0592"/>
+            <vignetting model="pa" focal="55" aperture="8" distance="1000" k1="-0.3376" k2="0.1448" k3="-0.0592"/>
+            <vignetting model="pa" focal="55" aperture="11" distance="10" k1="-0.3457" k2="0.1355" k3="-0.0389"/>
+            <vignetting model="pa" focal="55" aperture="11" distance="1000" k1="-0.3457" k2="0.1355" k3="-0.0389"/>
+            <vignetting model="pa" focal="55" aperture="16" distance="10" k1="-0.3620" k2="0.1643" k3="-0.0507"/>
+            <vignetting model="pa" focal="55" aperture="16" distance="1000" k1="-0.3620" k2="0.1643" k3="-0.0507"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Yashica</maker>
+        <model>Yashica ML 50mm f/1.7</model>
+        <mount>Contax/Yashica</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon Z6 -->
+            <distortion model="ptlens" focal="50" a="0.000507" b="-0.0121149" c="0.0142469"/>
+            <tca model="poly3" focal="50" vr="1.0001036" vb="0.9999077"/>
+			<vignetting model="pa" focal="50" aperture="1.7" distance="10" k1="-1.5913" k2="1.4230" k3="-0.5939"/>
+            <vignetting model="pa" focal="50" aperture="1.7" distance="1000" k1="-1.5913" k2="1.4230" k3="-0.5939"/>
+            <vignetting model="pa" focal="50" aperture="2.8" distance="10" k1="-0.1031" k2="-0.3121" k3="-0.0609"/>
+            <vignetting model="pa" focal="50" aperture="2.8" distance="1000" k1="-0.1031" k2="-0.3121" k3="-0.0609"/>
+            <vignetting model="pa" focal="50" aperture="4" distance="10" k1="-0.3140" k2="0.3036" k3="-0.2610"/>
+            <vignetting model="pa" focal="50" aperture="4" distance="1000" k1="-0.3140" k2="0.3036" k3="-0.2610"/>
+            <vignetting model="pa" focal="50" aperture="5.6" distance="10" k1="-0.2443" k2="-0.0088" k3="0.0500"/>
+            <vignetting model="pa" focal="50" aperture="5.6" distance="1000" k1="-0.2443" k2="-0.0088" k3="0.0500"/>
+            <vignetting model="pa" focal="50" aperture="8" distance="10" k1="-0.2851" k2="0.0835" k3="-0.0197"/>
+            <vignetting model="pa" focal="50" aperture="8" distance="1000" k1="-0.2851" k2="0.0835" k3="-0.0197"/>
+            <vignetting model="pa" focal="50" aperture="11" distance="10" k1="-0.2877" k2="0.0633" k3="0.0050"/>
+            <vignetting model="pa" focal="50" aperture="11" distance="1000" k1="-0.2877" k2="0.0633" k3="0.0050"/>
+            <vignetting model="pa" focal="50" aperture="16" distance="10" k1="-0.3023" k2="0.0876" k3="-0.0057"/>
+            <vignetting model="pa" focal="50" aperture="16" distance="1000" k1="-0.3023" k2="0.0876" k3="-0.0057"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Yashica</maker>
+        <model>Yashica ML 50mm f/2</model>
+        <mount>Contax/Yashica</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon Z6 -->
+            <distortion model="ptlens" focal="50" a="0.0009181" b="-0.0152438" c="0.0173586"/>
+            <tca model="poly3" focal="50" vr="1.0000630" vb="0.9999656"/>
+			<vignetting model="pa" focal="50" aperture="2" distance="10" k1="-1.7169" k2="1.6911" k3="-0.7362"/>
+            <vignetting model="pa" focal="50" aperture="2" distance="1000" k1="-1.7169" k2="1.6911" k3="-0.7362"/>
+            <vignetting model="pa" focal="50" aperture="2.8" distance="10" k1="-0.0363" k2="-1.2588" k3="0.7188"/>
+            <vignetting model="pa" focal="50" aperture="2.8" distance="1000" k1="-0.0363" k2="-1.2588" k3="0.7188"/>
+            <vignetting model="pa" focal="50" aperture="4" distance="10" k1="-0.2805" k2="0.1467" k3="-0.2403"/>
+            <vignetting model="pa" focal="50" aperture="4" distance="1000" k1="-0.2805" k2="0.1467" k3="-0.2403"/>
+            <vignetting model="pa" focal="50" aperture="5.6" distance="10" k1="-0.3264" k2="0.1757" k3="-0.1018"/>
+            <vignetting model="pa" focal="50" aperture="5.6" distance="1000" k1="-0.3264" k2="0.1757" k3="-0.1018"/>
+            <vignetting model="pa" focal="50" aperture="8" distance="10" k1="-0.3143" k2="0.0987" k3="-0.0249"/>
+            <vignetting model="pa" focal="50" aperture="8" distance="1000" k1="-0.3143" k2="0.0987" k3="-0.0249"/>
+            <vignetting model="pa" focal="50" aperture="11" distance="10" k1="-0.3214" k2="0.0902" k3="-0.0078"/>
+            <vignetting model="pa" focal="50" aperture="11" distance="1000" k1="-0.3214" k2="0.0902" k3="-0.0078"/>
+            <vignetting model="pa" focal="50" aperture="16" distance="10" k1="-0.3320" k2="0.1001" k3="-0.0068"/>
+            <vignetting model="pa" focal="50" aperture="16" distance="1000" k1="-0.3320" k2="0.1001" k3="-0.0068"/>
+        </calibration>
+    </lens>
+	
+	<lens>
+        <maker>Yashica</maker>
+        <model>Yashica ML 55mm F/4 Macro</model>
+        <mount>Contax/Yashica</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+			<!-- Taken with Nikon Z6 -->
+            <distortion model="ptlens" focal="55" a="0.00148607" b="-0.00599366" c="0.00808118"/>
+            <tca model="poly3" focal="55" vr="1.0000059" vb="0.9999865"/>
+            <vignetting model="pa" focal="55" aperture="4" distance="10" k1="-0.7850" k2="0.1328" k3="0.0813"/>
+            <vignetting model="pa" focal="55" aperture="4" distance="1000" k1="-0.7850" k2="0.1328" k3="0.0813"/>
+            <vignetting model="pa" focal="55" aperture="5.6" distance="10" k1="-0.2520" k2="-0.0952" k3="0.0169"/>
+            <vignetting model="pa" focal="55" aperture="5.6" distance="1000" k1="-0.2520" k2="-0.0952" k3="0.0169"/>
+            <vignetting model="pa" focal="55" aperture="8" distance="10" k1="-0.3198" k2="0.0927" k3="-0.0258"/>
+            <vignetting model="pa" focal="55" aperture="8" distance="1000" k1="-0.3198" k2="0.0927" k3="-0.0258"/>
+            <vignetting model="pa" focal="55" aperture="11" distance="10" k1="-0.3018" k2="0.0374" k3="0.0192"/>
+            <vignetting model="pa" focal="55" aperture="11" distance="1000" k1="-0.3018" k2="0.0374" k3="0.0192"/>
+            <vignetting model="pa" focal="55" aperture="16" distance="10" k1="-0.2982" k2="0.0359" k3="0.0176"/>
+            <vignetting model="pa" focal="55" aperture="16" distance="1000" k1="-0.2982" k2="0.0359" k3="0.0176"/>
+            <vignetting model="pa" focal="55" aperture="22" distance="10" k1="-0.2693" k2="-0.0192" k3="0.0473"/>
+            <vignetting model="pa" focal="55" aperture="22" distance="1000" k1="-0.2693" k2="-0.0192" k3="0.0473"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Voigtländer</maker>
+        <model>Voigtlander Nokton 28mm F1.5 Aspherical</model>
+        <model lang="en">Nokton 28mm F1.5 Aspherical</model>
+        <mount>Sony E</mount>
+        <mount>Nikon Z</mount>
+        <mount>Leica M</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with ILCE-7CM2, tca & vignetting coefficients fitted from exif data by lf_fitexif_se -->
+            <distortion model="ptlens" focal="28" a="0.010052" b="-0.0343339" c="0.0244028"/>
+            <tca model="poly3" focal="28" vr="1.0007521" cr="-0.0004828" br="0.0001092" vb="0.9993413" cb="0.0004002" bb="0.0000667"/>
+            <vignetting model="pa" focal="28" aperture="1.5" distance="10" k1="-2.1713419" k2="2.2736460" k3="-0.9439038"/>
+            <vignetting model="pa" focal="28" aperture="1.5" distance="1000" k1="-2.1713419" k2="2.2736460" k3="-0.9439038"/>
+            <vignetting model="pa" focal="28" aperture="2.0" distance="10" k1="-0.5771848" k2="-0.7693872" k3="0.6001283"/>
+            <vignetting model="pa" focal="28" aperture="2.0" distance="1000" k1="-0.5771848" k2="-0.7693872" k3="0.6001283"/>
+            <vignetting model="pa" focal="28" aperture="2.8" distance="10" k1="-0.6465983" k2="0.1152906" k3="-0.0665723"/>
+            <vignetting model="pa" focal="28" aperture="2.8" distance="1000" k1="-0.6465983" k2="0.1152906" k3="-0.0665723"/>
+            <vignetting model="pa" focal="28" aperture="4.0" distance="10" k1="-0.6808400" k2="0.1837761" k3="-0.0281370"/>
+            <vignetting model="pa" focal="28" aperture="4.0" distance="1000" k1="-0.6808400" k2="0.1837761" k3="-0.0281370"/>
+            <vignetting model="pa" focal="28" aperture="11.0" distance="10" k1="-0.6504217" k2="0.1140967" k3="0.0274113"/>
+            <vignetting model="pa" focal="28" aperture="11.0" distance="1000" k1="-0.6504217" k2="0.1140967" k3="0.0274113"/>
+            <vignetting model="pa" focal="28" aperture="16.0" distance="10" k1="-0.6623964" k2="0.1076236" k3="0.0379829"/>
+            <vignetting model="pa" focal="28" aperture="16.0" distance="1000" k1="-0.6623964" k2="0.1076236" k3="0.0379829"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Viltrox</maker>
+        <model>Viltrox 35mm F1.7 E</model>
+        <mount>Sony E</mount>
+        <mount>Fujifilm X</mount>
+        <mount>Nikon Z</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Sony ILCE-6000 -->
+            <distortion model="ptlens" focal="35" a="0.006113" b="-0.0140932" c="0.0129453"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Viltrox</maker>
+        <model>Viltrox 15mm F1.7 E</model>
+        <model lang="en">Viltrox AF 15mm F1.7 Air</model>
+        <mount>Sony E</mount>
+        <mount>Fujifilm X</mount>
+        <mount>Nikon Z</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Sony ILCE-6000 -->
+            <distortion model="ptlens" focal="15" a="0.0328093" b="-0.0801012" c="0.0351656"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Mamiya</maker>
+        <model>Mamiya/Sekor SX 55mm f/1.8</model>
+        <mount>M42</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Sony ILCE-7RM2 -->
+            <distortion model="ptlens" focal="55" a="-2.38988e-05" b="-0.00373166" c="0.00560618" />
+            <tca model="poly3" focal="55" br="-0.0000149" vr="1.0000798" bb="0.0000261" vb="0.9998597" />
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Petri</maker>
+        <model>Auto Petri 55mm f/1.8</model>
+        <mount>M42</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Sony ILCE-7RM2 -->
+            <distortion model="ptlens" focal="55" a="0.00192505" b="-0.0140858" c="0.00997224" />
+            <tca model="poly3" focal="55" br="0.0000240" vr="0.9999786" bb="-0.0000277" vb="1.0000675" />
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>TTArtisan</maker>
+        <model>E 23mm F1.8</model>
+        <model lang="en">TTArtisan AF 23mm F1.8</model>
+        <mount>Sony E</mount>
+        <mount>Fujifilm X</mount>
+        <mount>Nikon Z</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Sony NEX-5T -->
+            <distortion model="ptlens" focal="23" a="0.0195014" b="-0.053401" c="0.0290236"/>
+            <vignetting model="pa" focal="23" aperture="1.8" distance="10" k1="-1.1455" k2="0.1774" k3="0.2029"/>
+            <vignetting model="pa" focal="23" aperture="1.8" distance="1000" k1="-1.1455" k2="0.1774" k3="0.2029"/>
+            <vignetting model="pa" focal="23" aperture="2.2" distance="10" k1="-0.5170" k2="-1.1195" k3="0.9144"/>
+            <vignetting model="pa" focal="23" aperture="2.2" distance="1000" k1="-0.5170" k2="-1.1195" k3="0.9144"/>
+            <vignetting model="pa" focal="23" aperture="2.8" distance="10" k1="-0.0417" k2="-1.3303" k3="0.7501"/>
+            <vignetting model="pa" focal="23" aperture="2.8" distance="1000" k1="-0.0417" k2="-1.3303" k3="0.7501"/>
+            <vignetting model="pa" focal="23" aperture="3.5" distance="10" k1="-0.2666" k2="-0.2068" k3="-0.0376"/>
+            <vignetting model="pa" focal="23" aperture="3.5" distance="1000" k1="-0.2666" k2="-0.2068" k3="-0.0376"/>
+            <vignetting model="pa" focal="23" aperture="4.5" distance="10" k1="-0.3442" k2="0.0622" k3="-0.1353"/>
+            <vignetting model="pa" focal="23" aperture="4.5" distance="1000" k1="-0.3442" k2="0.0622" k3="-0.1353"/>
+            <vignetting model="pa" focal="23" aperture="5.6" distance="10" k1="-0.3969" k2="0.1754" k3="-0.1496"/>
+            <vignetting model="pa" focal="23" aperture="5.6" distance="1000" k1="-0.3969" k2="0.1754" k3="-0.1496"/>
+            <vignetting model="pa" focal="23" aperture="8" distance="10" k1="-0.3587" k2="0.0070" k3="0.0114"/>
+            <vignetting model="pa" focal="23" aperture="8" distance="1000" k1="-0.3587" k2="0.0070" k3="0.0114"/>
+            <vignetting model="pa" focal="23" aperture="11" distance="10" k1="-0.3662" k2="0.0114" k3="0.0063"/>
+            <vignetting model="pa" focal="23" aperture="11" distance="1000" k1="-0.3662" k2="0.0114" k3="0.0063"/>
+            <vignetting model="pa" focal="23" aperture="16" distance="10" k1="-0.3815" k2="0.0435" k3="-0.0147"/>
+            <vignetting model="pa" focal="23" aperture="16" distance="1000" k1="-0.3815" k2="0.0435" k3="-0.0147"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Viltrox</maker>
+        <model>Viltrox AF 9mm f/2.8 Z/E</model>
+        <model lang="en">Viltrox AF 9mm f/2.8 Z/E/XF</model>
+        <mount>Nikon Z</mount>
+        <mount>Sony E</mount>
+        <mount>Fujifilm X</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <distortion model="ptlens" focal="9" a="0.0381805" b="-0.1074494" c="0.0720635"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Viltrox</maker>
+        <model>AF 56/1.4 XF</model>
+        <model lang="en">Viltrox AF 56mm f/1.4 XF</model>
+        <mount>Fujifilm X</mount>
+        <mount>Nikon Z</mount>
+        <mount>Sony E</mount>
+        <mount>Canon EF</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Fujifilm X-T5 -->
+            <distortion model="ptlens" focal="56" a="0.0012839" b="-0.0028205" c="0.0121475"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Viltrox</maker>
+        <model>Viltrox AF 56mm f/1.2 E/Z</model>
+        <model lang="en">Viltrox AF 56mm f/1.2 Pro</model>
+        <mount>Sony E</mount>
+        <mount>Nikon Z</mount>
+        <mount>Fujifilm X</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <distortion model="ptlens" focal="56" a="0.0043108" b="-0.0111053" c="0.0172468"/>
+            <vignetting model="pa" focal="56" aperture="1.2" distance="10" k1="-1.5245" k2="1.3777" k3="-0.6125"/>
+            <vignetting model="pa" focal="56" aperture="1.2" distance="1000" k1="-1.5245" k2="1.3777" k3="-0.6125"/>
+            <vignetting model="pa" focal="56" aperture="1.4" distance="10" k1="-1.3378" k2="0.9542" k3="-0.3646"/>
+            <vignetting model="pa" focal="56" aperture="1.4" distance="1000" k1="-1.3378" k2="0.9542" k3="-0.3646"/>
+            <vignetting model="pa" focal="56" aperture="1.8" distance="10" k1="-0.1758" k2="-1.0416" k3="0.5906"/>
+            <vignetting model="pa" focal="56" aperture="1.8" distance="1000" k1="-0.1758" k2="-1.0416" k3="0.5906"/>
+            <vignetting model="pa" focal="56" aperture="2" distance="10" k1="-0.0376" k2="-0.9797" k3="0.4512"/>
+            <vignetting model="pa" focal="56" aperture="2" distance="1000" k1="-0.0376" k2="-0.9797" k3="0.4512"/>
+            <vignetting model="pa" focal="56" aperture="2.5" distance="10" k1="0.0287" k2="-0.6587" k3="0.1368"/>
+            <vignetting model="pa" focal="56" aperture="2.5" distance="1000" k1="0.0287" k2="-0.6587" k3="0.1368"/>
+            <vignetting model="pa" focal="56" aperture="2.8" distance="10" k1="-0.0432" k2="-0.2640" k3="-0.1632"/>
+            <vignetting model="pa" focal="56" aperture="2.8" distance="1000" k1="-0.0432" k2="-0.2640" k3="-0.1632"/>
+            <vignetting model="pa" focal="56" aperture="3.5" distance="10" k1="-0.2559" k2="0.5306" k3="-0.6849"/>
+            <vignetting model="pa" focal="56" aperture="3.5" distance="1000" k1="-0.2559" k2="0.5306" k3="-0.6849"/>
+            <vignetting model="pa" focal="56" aperture="4" distance="10" k1="-0.3289" k2="0.7490" k3="-0.8016"/>
+            <vignetting model="pa" focal="56" aperture="4" distance="1000" k1="-0.3289" k2="0.7490" k3="-0.8016"/>
+            <vignetting model="pa" focal="56" aperture="5.6" distance="10" k1="-0.4427" k2="0.8830" k3="-0.7286"/>
+            <vignetting model="pa" focal="56" aperture="5.6" distance="1000" k1="-0.4427" k2="0.8830" k3="-0.7286"/>
+            <vignetting model="pa" focal="56" aperture="8" distance="10" k1="-0.4125" k2="0.6148" k3="-0.4033"/>
+            <vignetting model="pa" focal="56" aperture="8" distance="1000" k1="-0.4125" k2="0.6148" k3="-0.4033"/>
+            <vignetting model="pa" focal="56" aperture="11" distance="10" k1="-0.3324" k2="0.3481" k3="-0.1748"/>
+            <vignetting model="pa" focal="56" aperture="11" distance="1000" k1="-0.3324" k2="0.3481" k3="-0.1748"/>
+            <vignetting model="pa" focal="56" aperture="16" distance="10" k1="-0.2752" k2="0.1740" k3="-0.0503"/>
+            <vignetting model="pa" focal="56" aperture="16" distance="1000" k1="-0.2752" k2="0.1740" k3="-0.0503"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>TTArtisan</maker>
+        <model>TTARTISAN 40mmF2.0Z</model>
+        <model lang="en">TTArtisan AF 40mm F2</model>
+        <mount>Nikon Z</mount>
+        <mount>Sony E</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon Z5 -->
+            <distortion model="ptlens" focal="40" a="0.00777613" b="-0.0172556" c="0.0143621"/>
+            <vignetting model="pa" focal="40.0" aperture="2.0" distance="10" k1="-1.5061840" k2="1.0333813" k3="-0.3803857" />
+            <vignetting model="pa" focal="40.0" aperture="2.0" distance="1000" k1="-1.5061840" k2="1.0333813" k3="-0.3803857" />
+            <vignetting model="pa" focal="40.0" aperture="2.8" distance="10" k1="-0.5151243" k2="-0.6530992" k3="0.4336096" />
+            <vignetting model="pa" focal="40.0" aperture="2.8" distance="1000" k1="-0.5151243" k2="-0.6530992" k3="0.4336096" />
+            <vignetting model="pa" focal="40.0" aperture="4.0" distance="10" k1="-0.5884751" k2="0.1114576" k3="-0.1576988" />
+            <vignetting model="pa" focal="40.0" aperture="4.0" distance="1000" k1="-0.5884751" k2="0.1114576" k3="-0.1576988" />
+            <vignetting model="pa" focal="40.0" aperture="5.6" distance="10" k1="-0.7169158" k2="0.4763204" k3="-0.3457353" />
+            <vignetting model="pa" focal="40.0" aperture="5.6" distance="1000" k1="-0.7169158" k2="0.4763204" k3="-0.3457353" />
+            <vignetting model="pa" focal="40.0" aperture="16.0" distance="10" k1="-0.5765391" k2="-0.0595856" k3="0.1372440" />
+            <vignetting model="pa" focal="40.0" aperture="16.0" distance="1000" k1="-0.5765391" k2="-0.0595856" k3="0.1372440" />
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Pergear</maker>
+        <model>Pergear 7.5mm f/2.8</model>
+        <mount>Micro 4/3 System </mount>
+        <cropfactor>2.0</cropfactor>
+        <aspect-ratio>4:3</aspect-ratio>
+        <calibration>
+            <!-- Taken with OM-5 -->
+            <distortion model="ptlens" focal="7.5" a="0.0299999" b="-0.078683" c="-0.2452711"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Yongnuo</maker>
+        <model>Yongnuo 25mm f/1.7 II</model>
+        <mount>Micro 4/3</mount>
+        <cropfactor>2.0</cropfactor>
+        <aspect-ratio>4:3</aspect-ratio>
+        <calibration>
+            <distortion model="ptlens" focal="25" a="0.0091836" b="-0.0361922" c="0.021467"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>LZOS</maker>
+        <model>Industar-61 L/Z MC 50mm f/2.8</model>
+        <mount>M42</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon Z6 II -->
+            <distortion model="ptlens" focal="50" a="-0.0017374" b="-0.0072563" c="0.0063777"/>
+            <tca model="poly3" focal="50" vr="1.0000217" vb="0.9999508"/>
+            <vignetting model="pa" focal="50" aperture="2.8" distance="10" k1="-1.0336" k2="0.5988" k3="-0.1623"/>
+            <vignetting model="pa" focal="50" aperture="2.8" distance="1000" k1="-1.0336" k2="0.5988" k3="-0.1623"/>
+            <vignetting model="pa" focal="50" aperture="4" distance="10" k1="-0.3693" k2="-0.0248" k3="0.0115"/>
+            <vignetting model="pa" focal="50" aperture="4" distance="1000" k1="-0.3693" k2="-0.0248" k3="0.0115"/>
+            <vignetting model="pa" focal="50" aperture="5.6" distance="10" k1="-0.4088" k2="0.0671" k3="0.0202"/>
+            <vignetting model="pa" focal="50" aperture="5.6" distance="1000" k1="-0.4088" k2="0.0671" k3="0.0202"/>
+            <vignetting model="pa" focal="50" aperture="8" distance="10" k1="-0.4110" k2="0.0646" k3="0.0229"/>
+            <vignetting model="pa" focal="50" aperture="8" distance="1000" k1="-0.4110" k2="0.0646" k3="0.0229"/>
+            <vignetting model="pa" focal="50" aperture="11" distance="10" k1="-0.4135" k2="0.0720" k3="0.0177"/>
+            <vignetting model="pa" focal="50" aperture="11" distance="1000" k1="-0.4135" k2="0.0720" k3="0.0177"/>
+            <vignetting model="pa" focal="50" aperture="16" distance="10" k1="-0.4257" k2="0.0740" k3="0.0221"/>
+            <vignetting model="pa" focal="50" aperture="16" distance="1000" k1="-0.4257" k2="0.0740" k3="0.0221"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>TTArtisan</maker>
+        <model>TTArtisan 50mm f/2</model>
+        <mount>Sony E</mount>
+        <mount>Fujifilm X</mount>
+        <mount>Canon RF</mount>
+        <mount>Nikon Z</mount>
+        <mount>Micro 4/3 System</mount>
+        <mount>Leica L</mount>
+        <mount>Canon RF</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Sony Alpha 7 -->
+            <distortion model="ptlens" focal="50" a="-0.017" b="0.052" c="-0.025" />
+            <tca model="poly3" focal="50.0" vr="1.0000303" vb="0.9997727" />
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Meike</maker>
+        <model>E 33mm F1.4 STM NEO</model>
+		<model lang="en">Meike E 33mm F1.4 STM NEO</model>
+        <mount>Sony E</mount>
+		<mount>Nikon Z</mount>
+		<mount>Fujifilm X</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Sony ILCE-6400 -->
+            <distortion model="ptlens" focal="33" a="-0.00027" b="-0.00687" c="0.0015"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>TTArtisan</maker>
+        <model>TTArtisan APS-C 35mm F1.4</model>
+        <mount>Leica L</mount>
+        <mount>Sony E</mount>
+        <mount>Nikon Z</mount>
+        <mount>Fujifilm X</mount>
+        <mount>Canon RF</mount>
+        <mount>Canon EF-M</mount>
+        <mount>Micro 4/3 System</mount>
+        <cropfactor>1.534</cropfactor>
+        <calibration>
+            <!-- Taken with Fujifilm X-A10 -->
+            <distortion model="ptlens" focal="35" a="0.005844" b="-0.0236362" c="0.0151378"/>
+            <tca model="poly3" focal="35" vr="1.0000029" vb="1.0000623"/>
+            <tca model="poly3" focal="35" vr="1.0000118" vb="1.0000790"/>
+        </calibration>
+    </lens>
+
+	<lens>
+        <maker>Viltrox</maker>
+        <model>Viltrox AF 14mm f/4.0 Z/FE</model>
+        <model lang="en">Viltrox AF 14mm f/4.0</model>
+        <mount>Nikon Z</mount>
+        <mount>Sony E</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Nikon Z6M3 -->
+            <distortion model="ptlens" focal="14" a="0.03431" b="-0.11264" c="0.09647"/>
         </calibration>
     </lens>
 
