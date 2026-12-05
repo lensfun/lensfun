@@ -1953,6 +1953,31 @@
 
     <lens>
         <maker>Pergear</maker>
+        <model>Pergear 35mm f/1.4</model>
+        <mount>Sony E</mount>
+        <mount>Canon RF</mount>
+        <mount>Leica L</mount>
+        <mount>Nikon Z</mount>
+        <cropfactor>1.0</cropfactor>
+        <calibration>
+            <!-- Taken with Sony ILCE-7M3 (α7 III) -->
+            <distortion model="ptlens" focal="35" a="0.003" b="-0.026" c="0.025"/>
+            <tca model="poly3" focal="35" br="-0.0001457" vr="1.0003906" bb="0.0002323" vb="0.9994182"/>
+            <vignetting model="pa" focal="35" aperture="1.4" distance="10" k1="-1.7566" k2="1.5736" k3="-0.6709"/>
+            <vignetting model="pa" focal="35" aperture="1.4" distance="1000" k1="-1.7566" k2="1.5736" k3="-0.6709"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="10" k1="-0.4894" k2="-0.2403" k3="0.0297"/>
+            <vignetting model="pa" focal="35" aperture="2.8" distance="1000" k1="-0.4894" k2="-0.2403" k3="0.0297"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="10" k1="-0.6726" k2="0.3809" k3="-0.1915"/>
+            <vignetting model="pa" focal="35" aperture="4" distance="1000" k1="-0.6726" k2="0.3809" k3="-0.1915"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="10" k1="-0.6246" k2="0.1833" k3="-0.0131"/>
+            <vignetting model="pa" focal="35" aperture="5.6" distance="1000" k1="-0.6246" k2="0.1833" k3="-0.0131"/>
+            <vignetting model="pa" focal="35" aperture="8" distance="10" k1="-0.6282" k2="0.1798" k3="-0.0084"/>
+            <vignetting model="pa" focal="35" aperture="8" distance="1000" k1="-0.6282" k2="0.1798" k3="-0.0084"/>
+        </calibration>
+    </lens>
+
+    <lens>
+        <maker>Pergear</maker>
         <model>Pergear 60mm f/2.8 MK2 Macro</model>
         <mount>Sony E</mount>
         <mount>Nikon Z</mount>
