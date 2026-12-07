@@ -4798,6 +4798,26 @@
         <cropfactor>1</cropfactor>
         <calibration>
             <distortion model="ptlens" focal="28" a="0.018" b="-0.048" c="0.019"/>
+            <!-- Taken with Canon EOS 5DIII -->
+            <tca model="poly3" focal="28.0" vr="1.0004334" vb="0.9999198" />
+            <vignetting model="pa" focal="28.0" aperture="1.8" distance="10" k1="-1.4630683" k2="1.2182597" k3="-0.5406082" />
+            <vignetting model="pa" focal="28.0" aperture="1.8" distance="1000" k1="-1.4630683" k2="1.2182597" k3="-0.5406082" />
+            <vignetting model="pa" focal="28.0" aperture="2.0" distance="10" k1="-0.6971350" k2="-0.2226588" k3="0.2121877" />
+            <vignetting model="pa" focal="28.0" aperture="2.0" distance="1000" k1="-0.6971350" k2="-0.2226588" k3="0.2121877" />
+            <vignetting model="pa" focal="28.0" aperture="2.8" distance="10" k1="-0.7086052" k2="0.3932095" k3="-0.2040989" />
+            <vignetting model="pa" focal="28.0" aperture="2.8" distance="1000" k1="-0.7086052" k2="0.3932095" k3="-0.2040989" />
+            <vignetting model="pa" focal="28.0" aperture="4.0" distance="10" k1="-0.6774058" k2="0.2400457" k3="-0.0271529" />
+            <vignetting model="pa" focal="28.0" aperture="4.0" distance="1000" k1="-0.6774058" k2="0.2400457" k3="-0.0271529" />
+            <vignetting model="pa" focal="28.0" aperture="5.6" distance="10" k1="-0.6796199" k2="0.2449305" k3="-0.0279178" />
+            <vignetting model="pa" focal="28.0" aperture="5.6" distance="1000" k1="-0.6796199" k2="0.2449305" k3="-0.0279178" />
+            <vignetting model="pa" focal="28.0" aperture="8.0" distance="10" k1="-0.6806891" k2="0.2518005" k3="-0.0340643" />
+            <vignetting model="pa" focal="28.0" aperture="8.0" distance="1000" k1="-0.6806891" k2="0.2518005" k3="-0.0340643" />
+            <vignetting model="pa" focal="28.0" aperture="11.0" distance="10" k1="-0.6727669" k2="0.2334078" k3="-0.0219348" />
+            <vignetting model="pa" focal="28.0" aperture="11.0" distance="1000" k1="-0.6727669" k2="0.2334078" k3="-0.0219348" />
+            <vignetting model="pa" focal="28.0" aperture="16.0" distance="10" k1="-0.6408880" k2="0.1677228" k3="0.0163543" />
+            <vignetting model="pa" focal="28.0" aperture="16.0" distance="1000" k1="-0.6408880" k2="0.1677228" k3="0.0163543" />
+            <vignetting model="pa" focal="28.0" aperture="22.0" distance="10" k1="-0.6153273" k2="0.1272685" k3="0.0336534" />
+            <vignetting model="pa" focal="28.0" aperture="22.0" distance="1000" k1="-0.6153273" k2="0.1272685" k3="0.0336534" />
         </calibration>
     </lens>
 
