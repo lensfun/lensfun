@@ -18,10 +18,6 @@ requests bear the label “calibration request”.
 .. _Torsten Bronger: mailto:bronger@physik.rwth-aachen.de
 .. _Lensfun repository: https://github.com/lensfun/lensfun
 
-Note that the official Lensfun Git repository still resides on Sourceforge.
-The GitHub clone is only used for an easier calibration workflow.  (And to make
-my GitHub profile look better.)
-
 
 Nextcloud
 --------
