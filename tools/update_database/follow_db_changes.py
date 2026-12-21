@@ -3,9 +3,8 @@
 """Generator for database tarballs, in different Lensfun versions.
 
 This program is intended to run as a cronjob, and possibly be run as needed.
-It creates a versions.json file and tarballs in the given output directory.  If
-desired, it also pushes its content to sourceforge.de.  The
-``calibration_webserver`` package must be in the PYTHONPATH.
+It creates a versions.json file and tarballs in the given output directory.
+The ``calibration_webserver`` package must be in the PYTHONPATH.
 
 Since this script reads the same configuration file as the calibration
 webserver in $HOME, it should run as the webserver user.  If this is not
@@ -33,7 +32,6 @@ from xml_converter import XMLFile
 parser = argparse.ArgumentParser(description="Generate tar balls of the Lensfun database, also for older versions.")
 parser.add_argument("output_path", help="Directory where to put the XML files.  They are put in the db/ subdirectory.  "
                     "It needn't exist yet.")
-parser.add_argument("--upload", action="store_true", help="Upload the files to Sourceforge, too.")
 args = parser.parse_args()
 
 config = configparser.ConfigParser()
@@ -200,10 +198,6 @@ if db_was_updated:
     xml_files, timestamp = fetch_xml_files()
     output_path = os.path.join(args.output_path, "db")
     xml_converter.generate_database_tarballs(xml_files, timestamp, output_path)
-    if args.upload:
-        subprocess.check_call(
-            ["rsync", "-a", "--delete", output_path if output_path.endswith("/") else output_path + "/",
-             config["SourceForge"]["login"] + "@web.sourceforge.net:/home/project-web/lensfun/htdocs/db"])
 
 nextcloud.sync()
 close_github_issues()
