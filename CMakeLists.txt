@@ -1,5 +1,5 @@
-# require at least cmake 3.12
-CMAKE_MINIMUM_REQUIRED(VERSION 3.12 FATAL_ERROR)
+# require at least cmake 3.15
+CMAKE_MINIMUM_REQUIRED(VERSION 3.15 FATAL_ERROR)
 
 # path for helper modules
 set(CMAKE_MODULE_PATH "${CMAKE_MODULE_PATH}" "${CMAKE_SOURCE_DIR}/cmake/modules")
@@ -131,17 +131,7 @@ IF(WIN32)
   IF (MSVC)
     IF(BUILD_WITH_MSVC_STATIC_RUNTIME)
       # compile everything for the static C runtime
-      FOREACH(TYPE C CXX)
-        # makefiles use blank configuration
-        FOREACH(CFG "_DEBUG" "_MINSIZEREL" "_RELEASE" "_RELWITHDEBINFO")
-          SET(NEW_FLAGS "${CMAKE_${TYPE}_FLAGS${CFG}}")
-          # fix up static libc flags
-          STRING(REPLACE "/MD" "/MT" NEW_FLAGS "${NEW_FLAGS}")
-          # *FORCE* to override what's already placed into the cache
-          SET(CMAKE_${TYPE}_FLAGS${CFG} "${NEW_FLAGS}" CACHE STRING
-            "CMAKE_${TYPE}_FLAGS${CFG} (overwritten to ensure static build)" FORCE)
-        ENDFOREACH(CFG)
-      ENDFOREACH(TYPE)
+      SET(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
       # link only with the static C runtime !! THIS IS A MUST !!
       SET(NEW_FLAGS "${CMAKE_EXE_LINKER_FLAGS}")
       # ensure that the flags are not duplicaated on subsequent runs
